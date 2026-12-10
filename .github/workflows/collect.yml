@@ -1,0 +1,55 @@
+# Runs the collector in the cloud every 15 minutes. Blizzard publishes a new
+# auction snapshot about once an hour; most runs find nothing new and stop.
+# What the collector keeps between runs lives on the "data" branch as a single
+# commit that is replaced each time, so the repository does not grow.
+name: collect
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get what the last run kept
+        run: |
+          git clone --quiet --depth=1 --branch data \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data || mkdir -p data
+
+      - name: Collect
+        env:
+          BNET_CLIENT_ID: d22eacd58725420ba89131bdbe6681f3
+          BNET_CLIENT_SECRET: ${{ secrets.BNET_CLIENT_SECRET }}
+          FLIPBUY_HOME: data
+          FLIPBUY_ADDON_DIR: data
+          FLIPBUY_ARCHIVE: "0"
+        run: python3 collector.py
+
+      - name: Keep the result (one commit, replaced every time)
+        run: |
+          cd data
+          rm -f running.lock
+          if [ -d .git ] && [ -z "$(git status --porcelain)" ]; then
+            echo "nothing new"
+            exit 0
+          fi
+          rm -rf .git
+          git init --quiet --initial-branch=data
+          git config user.name "flipbuy-collector"
+          git config user.email "flipbuy-collector@users.noreply.github.com"
+          git add --all
+          git commit --quiet --message "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet --force \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
