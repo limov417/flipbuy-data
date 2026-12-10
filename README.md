@@ -9,4 +9,7 @@ for the FlipBuy and Offline Auction House addons.
 - The results are on the [`data` branch](../../tree/data): `Data.lua` is the file the
   Offline Auction House addon loads; the rest is what the collector keeps between runs.
 
+- Every raw snapshot of the last 14 days is a file of the
+  [`snapshots` release](../../releases/tag/snapshots).
+
 The Battle.net API secret is stored as the repository secret `BNET_CLIENT_SECRET`.

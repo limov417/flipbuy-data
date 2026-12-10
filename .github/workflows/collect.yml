@@ -38,6 +38,7 @@ jobs:
         run: python3 collector.py
 
       - name: Keep the result (one commit, replaced every time)
+        id: keep
         run: |
           cd data
           rm -f running.lock
@@ -45,6 +46,7 @@ jobs:
             echo "nothing new"
             exit 0
           fi
+          echo "changed=1" >> "$GITHUB_OUTPUT"
           rm -rf .git
           git init --quiet --initial-branch=data
           git config user.name "flipbuy-collector"
@@ -53,3 +55,22 @@ jobs:
           git commit --quiet --message "data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push --quiet --force \
             "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+
+      # Every snapshot as it was, kept for 14 days as a file of the "snapshots"
+      # release, so a computer that was off can still pick them all up later.
+      # Release files are not part of the repository, so it stays small.
+      - name: Keep the raw snapshot for two weeks
+        if: steps.keep.outputs.changed == '1' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f data/state.json.gz ] || exit 0
+          stamp=$(python3 -c "import gzip, json, time; s = json.load(gzip.open('data/state.json.gz')); print(time.strftime('%Y-%m-%dT%H%MZ', time.gmtime(s['comm']['at'])))")
+          gh release view snapshots >/dev/null 2>&1 || gh release create snapshots --target main \
+            --title "Raw auction snapshots" --notes "One file per hourly snapshot, kept for 14 days."
+          cp data/state.json.gz "$stamp.json.gz"
+          gh release upload snapshots "$stamp.json.gz" --clobber
+          limit=$(date -u -d '14 days ago' +%Y-%m-%dT%H%MZ)
+          gh release view snapshots --json assets --jq '.assets[].name' | while read -r name; do
+            if [ "${name%.json.gz}" \< "$limit" ]; then gh release delete-asset snapshots "$name" --yes; fi
+          done
