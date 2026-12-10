@@ -152,8 +152,8 @@ def read_lots(data):
 
 
 def compare(old, new, hours):
-    """What left between two snapshots, per item: [pieces sold, their value,
-    pieces taken down].
+    """What changed between two snapshots, per item: [pieces sold, their value,
+    pieces taken down, pieces newly put on sale].
 
     A lot that vanished before it could run out was bought or taken down by its
     seller. It counts as taken down only when plenty of cheaper lots that were
@@ -177,7 +177,10 @@ def compare(old, new, hours):
             total += pieces
         sums.append(total)
         below[item] = sums
-    gone = collections.defaultdict(lambda: [0, 0, 0])
+    gone = collections.defaultdict(lambda: [0, 0, 0, 0])
+    for number, (item, quantity, _, _) in new.items():
+        if number not in old:
+            gone[item][3] += quantity  # put on sale since the last snapshot
     for number, (item, quantity, price, time_left) in old.items():
         now = new.get(number)
         if now:
@@ -273,12 +276,15 @@ def main():
                 day = str(int(at // 86400))
                 gone = compare(before["lots"], lots, hours)
                 sold = stats["sold"][kind]
-                for item, (pieces, value, taken) in gone.items():
-                    if pieces or taken:
-                        cell = sold.setdefault(str(item), {}).setdefault(day, [0, 0, 0])
+                for item, (pieces, value, taken, listed) in gone.items():
+                    if pieces or taken or listed:
+                        cell = sold.setdefault(str(item), {}).setdefault(day, [0, 0, 0, 0])
+                        if len(cell) < 4:
+                            cell.append(0)  # days counted before listings were tracked
                         cell[0] += pieces
                         cell[1] += round(value)
                         cell[2] += taken
+                        cell[3] += listed
                 stats["hours"][kind][day] = round(stats["hours"][kind].get(day, 0) + hours, 3)
                 log(kind, "new snapshot,", len(lots), "lots,", f"{hours:.2f} h since the last one,",
                     sum(g[0] for g in gone.values()), "pieces sold,", sum(g[2] for g in gone.values()), "taken down")
@@ -402,6 +408,7 @@ def write_addon_file(state, stats, settings, names):
             gone = sum(days[d][0] for d in recent if d in days)
             value = sum(days[d][1] for d in recent if d in days)
             taken = sum(days[d][2] for d in recent if d in days)
+            listed = sum(days[d][3] for d in recent if d in days and len(days[d]) > 3)
             if not levels and not gone:
                 continue
             key = str(item)
@@ -438,6 +445,8 @@ def write_addon_file(state, stats, settings, names):
                 fields += [f"s={lua_number(gone / hours * 24)}", f"v={lua_number(value / gone)}"]
             if taken and hours > 0:
                 fields.append(f"c={lua_number(taken / hours * 24)}")
+            if listed and hours > 0:
+                fields.append(f"a={lua_number(listed / hours * 24)}")
             if kind == "comm":
                 fields.append("k=1")
             past = daily.get(key)
@@ -465,7 +474,7 @@ def write_addon_file(state, stats, settings, names):
         "-- Per item: [1] = name, ql = quality, lv = item level, cl / sc = class and subclass, l = the cheapest\n"
         "-- prices {price, pieces, price, pieces...}, m = cheapest lot, q = pieces on sale, n = different prices,\n"
         "-- w = where the wall starts, s = pieces sold per day, v = their average price, c = pieces taken down\n"
-        "-- per day, k = sold in stacks, d = by day {day, price, pieces, sold, ...}, h = by snapshot {time, price,\n"
+        "-- per day, a = pieces newly put on sale per day, k = sold in stacks, d = by day {day, price, pieces, sold, ...}, h = by snapshot {time, price,\n"
         "-- pieces, ...} (price = the wall, or the cheapest lot where there is no wall).\n"
         "OfflineAHData = {\n"
         f"comm = {made['comm']}, items = {made['items']}, -- when Blizzard made each snapshot (unix time)\n"
