@@ -31,14 +31,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Look for a new snapshot every ten minutes
+      - name: Look for a new snapshot every ten minutes, then hand over
         run: |
           until=$((SECONDS + 330 * 60))
           while [ "$SECONDS" -lt "$until" ]; do
             bash cycle.sh || true
             sleep 600
           done
-
-      - name: Hand over to the next run
-        if: always()
-        run: gh workflow run collect.yml --ref main
+          # Reached only after the full five and a half hours, so a run that
+          # breaks early can never start an endless chain of broken runs.
+          gh workflow run collect.yml --ref main
