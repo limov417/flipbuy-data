@@ -14,6 +14,7 @@
 #   snapshots\      every snapshot as it was, by day (kept for 90 days)
 #   collector.log   what each run did
 import base64
+import bisect
 import collections
 import concurrent.futures
 import email.utils
@@ -152,29 +153,46 @@ def read_lots(data):
 
 def compare(old, new, hours):
     """What left between two snapshots, per item: [pieces sold, their value,
-    pieces taken down]. Buyers take the cheapest first, so a lot that vanished
-    while a cheaper old lot is still there was most likely taken down by its
-    seller; one that was among the cheapest was most likely bought."""
-    cheapest_left = {}
-    for number, (item, _, price, _) in old.items():
+    pieces taken down].
+
+    A lot that vanished before it could run out was bought or taken down by its
+    seller. It counts as taken down only when plenty of cheaper lots that were
+    there all along are still there: at least as many pieces as the lot itself
+    and at least 2% of everything that was on sale. A buyer would have taken
+    those first. A few cheap pieces left do not count: they may be the buyer's
+    own (a reseller's bait is exactly that), and nobody buys their own lots."""
+    left = collections.defaultdict(list)  # item -> [(price, pieces)] of old lots that are still there
+    stock = collections.Counter()  # item -> pieces on sale in the old snapshot
+    for number, (item, quantity, price, _) in old.items():
+        stock[item] += quantity
         if number in new and price is not None:
-            if item not in cheapest_left or price < cheapest_left[item]:
-                cheapest_left[item] = price
+            left[item].append((price, new[number][1]))
+    prices, below = {}, {}
+    for item, lots in left.items():
+        lots.sort()
+        prices[item] = [p for p, _ in lots]
+        total, sums = 0, []
+        for _, pieces in lots:
+            sums.append(total)  # pieces strictly cheaper than this lot (or as cheap and listed before it)
+            total += pieces
+        sums.append(total)
+        below[item] = sums
     gone = collections.defaultdict(lambda: [0, 0, 0])
-    for number, (item, quantity, price, left) in old.items():
+    for number, (item, quantity, price, time_left) in old.items():
         now = new.get(number)
         if now:
             if now[1] < quantity and price is not None:  # part of the lot was bought: certain
                 gone[item][0] += quantity - now[1]
                 gone[item][1] += (quantity - now[1]) * price
             continue
-        if price is None or LEAST_LEFT.get(left, 0) <= hours:
+        if price is None or LEAST_LEFT.get(time_left, 0) <= hours:
             continue  # no buyout price, or it may simply have run out
-        if item not in cheapest_left or price <= cheapest_left[item]:
+        cheaper = below[item][bisect.bisect_left(prices[item], price)] if item in prices else 0
+        if cheaper >= quantity and cheaper * 50 >= stock[item]:
+            gone[item][2] += quantity
+        else:
             gone[item][0] += quantity
             gone[item][1] += quantity * price
-        else:
-            gone[item][2] += quantity
     return gone
 
 
