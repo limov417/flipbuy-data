@@ -1,16 +1,20 @@
-# Runs the collector in the cloud every 15 minutes. Blizzard publishes a new
-# auction snapshot about once an hour; most runs find nothing new and stop.
-# What the collector keeps between runs lives on the "data" branch as a single
-# commit that is replaced each time, so the repository does not grow.
+# Keeps the collector going in the cloud around the clock.
+#
+# GitHub's own timer for scheduled runs is not reliable (runs come late or not
+# at all), so this does not depend on it: one run looks for a new snapshot every
+# ten minutes for about five and a half hours, then starts the next run itself.
+# The timer below is only a safety net that restarts the chain if it ever stops.
+# Only one run works at a time; a second one waits for it to finish.
 name: collect
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: collect
@@ -19,58 +23,22 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BNET_CLIENT_ID: d22eacd58725420ba89131bdbe6681f3
+      BNET_CLIENT_SECRET: ${{ secrets.BNET_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Get what the last run kept
+      - name: Look for a new snapshot every ten minutes
         run: |
-          git clone --quiet --depth=1 --branch data \
-            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data || mkdir -p data
-
-      - name: Collect
-        env:
-          BNET_CLIENT_ID: d22eacd58725420ba89131bdbe6681f3
-          BNET_CLIENT_SECRET: ${{ secrets.BNET_CLIENT_SECRET }}
-          FLIPBUY_HOME: data
-          FLIPBUY_ADDON_DIR: data
-          FLIPBUY_ARCHIVE: "0"
-        run: python3 collector.py
-
-      - name: Keep the result (one commit, replaced every time)
-        id: keep
-        run: |
-          cd data
-          rm -f running.lock
-          if [ -d .git ] && [ -z "$(git status --porcelain)" ]; then
-            echo "nothing new"
-            exit 0
-          fi
-          echo "changed=1" >> "$GITHUB_OUTPUT"
-          rm -rf .git
-          git init --quiet --initial-branch=data
-          git config user.name "flipbuy-collector"
-          git config user.email "flipbuy-collector@users.noreply.github.com"
-          git add --all
-          git commit --quiet --message "data $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push --quiet --force \
-            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
-
-      # Every snapshot as it was, kept for 14 days as a file of the "snapshots"
-      # release, so a computer that was off can still pick them all up later.
-      # Release files are not part of the repository, so it stays small.
-      - name: Keep the raw snapshot for two weeks
-        if: steps.keep.outputs.changed == '1' || github.event_name == 'workflow_dispatch'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          [ -f data/state.json.gz ] || exit 0
-          stamp=$(python3 -c "import gzip, json, time; s = json.load(gzip.open('data/state.json.gz')); print(time.strftime('%Y-%m-%dT%H%MZ', time.gmtime(s['comm']['at'])))")
-          gh release view snapshots >/dev/null 2>&1 || gh release create snapshots --target main \
-            --title "Raw auction snapshots" --notes "One file per hourly snapshot, kept for 14 days."
-          cp data/state.json.gz "$stamp.json.gz"
-          gh release upload snapshots "$stamp.json.gz" --clobber
-          limit=$(date -u -d '14 days ago' +%Y-%m-%dT%H%MZ)
-          gh release view snapshots --json assets --jq '.assets[].name' | while read -r name; do
-            if [ "${name%.json.gz}" \< "$limit" ]; then gh release delete-asset snapshots "$name" --yes; fi
+          until=$((SECONDS + 330 * 60))
+          while [ "$SECONDS" -lt "$until" ]; do
+            bash cycle.sh || true
+            sleep 600
           done
+
+      - name: Hand over to the next run
+        if: always()
+        run: gh workflow run collect.yml --ref main
