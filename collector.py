@@ -331,6 +331,8 @@ def learn_names(state, token, settings):
             known = names.get(str(item))
             if known is None or (isinstance(known, (int, float)) and now - known > 7 * 86400):
                 wanted.add(item)
+            elif isinstance(known, list) and known[2] in (1, 11) and len(known) < 8:
+                wanted.add(item)  # a bag learned before its number of slots was kept
     if not wanted:
         return names, 0
     base = f"https://{settings['region']}.api.blizzard.com/data/wow/item/"
@@ -344,7 +346,8 @@ def learn_names(state, token, settings):
             return item, [d.get("name"), QUALITY.get((d.get("quality") or {}).get("type"), 1),
                           (d.get("item_class") or {}).get("id"), (d.get("item_subclass") or {}).get("id"),
                           d.get("level") or 0, d.get("required_level") or 0,
-                          (d.get("inventory_type") or {}).get("type")]
+                          (d.get("inventory_type") or {}).get("type"),
+                          ((d.get("preview_item") or {}).get("container_slots") or {}).get("value") or 0]
         except urllib.error.HTTPError as error:
             return item, (now if error.code == 404 else None)  # 404: Blizzard does not know this item
         except Exception:
@@ -360,8 +363,8 @@ def learn_names(state, token, settings):
             if time.time() > deadline:
                 break
             for item, answer in pool.map(ask, queue[start:start + 200]):
-                if answer is None:
-                    failed += 1
+                if answer is None or (not isinstance(answer, list) and isinstance(names.get(str(item)), list)):
+                    failed += 1  # no answer; what is already known about the item stays
                     continue
                 names[str(item)] = answer
                 if isinstance(answer, list):
@@ -428,6 +431,10 @@ def write_addon_file(state, stats, settings, names):
             if isinstance(about, list) and about[0]:
                 fields.append(json.dumps(about[0], ensure_ascii=False))
                 fields += [f"ql={about[1]}", f"lv={about[4]}"]
+                if len(about) > 5 and about[5]:
+                    fields.append(f"rl={about[5]}")  # the level a character needs to use it
+                if len(about) > 7 and about[7]:
+                    fields.append(f"bs={about[7]}")  # slots, for a bag
                 if about[2] is not None:
                     fields.append(f"cl={about[2]}")
                 if about[3] is not None:
