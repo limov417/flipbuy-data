@@ -139,15 +139,26 @@ def archive(kind, at, lots, settings):
         log("could not archive the snapshot:", error)
 
 
+VARIANT = 1000000  # a green item "of the Eagle" is kept as: its variant number * VARIANT + the item's number
+
+
 def read_lots(data):
-    """{lot number: [item, quantity, price of one piece or None, time left]}"""
+    """{lot number: [item, quantity, price of one piece or None, time left]}
+
+    Gear with random properties ("of the Eagle", "of the Monkey"...) comes with
+    a variant number; each variant is a different thing with its own price, so
+    it is kept as an item of its own."""
     lots = {}
     for lot in data.get("auctions", []):
         quantity = lot.get("quantity", 1) or 1
         price = lot.get("unit_price")
         if price is None and lot.get("buyout"):
             price = lot["buyout"] / quantity
-        lots[str(lot["id"])] = [lot["item"]["id"], quantity, price, lot.get("time_left", "")]
+        item = lot["item"]["id"]
+        variant = lot["item"].get("bonus_lists")
+        if variant:
+            item += variant[0] * VARIANT
+        lots[str(lot["id"])] = [item, quantity, price, lot.get("time_left", "")]
     return lots
 
 
@@ -270,6 +281,9 @@ def main():
             continue
         lots = read_lots(data)
         at = email.utils.parsedate_to_datetime(made).timestamp() if made else time.time()
+        if kind == "items" and state.get("v") != 2:
+            before = {}  # kept before variants were told apart: not comparable, start over once
+            state["v"] = 2
         if before.get("lots"):
             hours = (at - before["at"]) / 3600
             if 0 < hours <= 12:
@@ -328,11 +342,12 @@ def learn_names(state, token, settings):
     wanted = set()
     for kind in ("comm", "items"):
         for item, _, _, _ in ((state.get(kind) or {}).get("lots") or {}).values():
+            item %= VARIANT
             known = names.get(str(item))
             if known is None or (isinstance(known, (int, float)) and now - known > 7 * 86400):
                 wanted.add(item)
-            elif isinstance(known, list) and known[2] in (1, 11) and len(known) < 8:
-                wanted.add(item)  # a bag learned before its number of slots was kept
+            elif isinstance(known, list) and len(known) < 9:
+                wanted.add(item)  # learned before bag slots and the vendor's price were kept
     if not wanted:
         return names, 0
     base = f"https://{settings['region']}.api.blizzard.com/data/wow/item/"
@@ -347,7 +362,8 @@ def learn_names(state, token, settings):
                           (d.get("item_class") or {}).get("id"), (d.get("item_subclass") or {}).get("id"),
                           d.get("level") or 0, d.get("required_level") or 0,
                           (d.get("inventory_type") or {}).get("type"),
-                          ((d.get("preview_item") or {}).get("container_slots") or {}).get("value") or 0]
+                          ((d.get("preview_item") or {}).get("container_slots") or {}).get("value") or 0,
+                          d.get("sell_price") or 0]
         except urllib.error.HTTPError as error:
             return item, (now if error.code == 404 else None)  # 404: Blizzard does not know this item
         except Exception:
@@ -357,7 +373,7 @@ def learn_names(state, token, settings):
     # at most a few minutes on it and keeps what it got; the rest comes next time.
     learned = missing = failed = 0
     deadline = time.time() + float(settings.get("names_minutes", 4)) * 60
-    queue = sorted(wanted)
+    queue = sorted(wanted, key=lambda item: (isinstance(names.get(str(item)), list), item))  # new items first
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for start in range(0, len(queue), 200):
             if time.time() > deadline:
@@ -427,7 +443,7 @@ def write_addon_file(state, stats, settings, names):
                     series.append([int(at), price_now, pieces])
                     del series[:-48]
             fields = []
-            about = names.get(str(item))
+            about = names.get(str(item % VARIANT))
             if isinstance(about, list) and about[0]:
                 fields.append(json.dumps(about[0], ensure_ascii=False))
                 fields += [f"ql={about[1]}", f"lv={about[4]}"]
@@ -435,6 +451,8 @@ def write_addon_file(state, stats, settings, names):
                     fields.append(f"rl={about[5]}")  # the level a character needs to use it
                 if len(about) > 7 and about[7]:
                     fields.append(f"bs={about[7]}")  # slots, for a bag
+                if len(about) > 8 and about[8]:
+                    fields.append(f"vp={about[8]}")  # what a vendor pays for it
                 if about[2] is not None:
                     fields.append(f"cl={about[2]}")
                 if about[3] is not None:
@@ -442,6 +460,8 @@ def write_addon_file(state, stats, settings, names):
                 slot = about[6] if len(about) > 6 else None
                 if slot and slot != "NON_EQUIP" and about[2] in (2, 4):
                     fields.append('sl="' + ("CHEST" if slot == "ROBE" else slot) + '"')
+            if item >= VARIANT:
+                fields += [f"id={item % VARIANT}", f"b={item // VARIANT}"]
             if levels:
                 fields.append("l={" + ",".join(f"{lua_number(p)},{q}" for p, q in levels[:show]) + "}")
             if levels:
@@ -478,7 +498,9 @@ def write_addon_file(state, stats, settings, names):
     made = {kind: int((state.get(kind) or {}).get("at") or 0) for kind in ("comm", "items")}
     text = (
         "-- Written by the FlipBuy collector (collector.py). Do not edit: it is replaced about once an hour.\n"
-        "-- Per item: [1] = name, ql = quality, lv = item level, cl / sc = class and subclass, l = the cheapest\n"
+        "-- Per item: [1] = name, ql = quality, lv = item level, rl = level needed, bs = bag slots, vp = vendor pays,\n"
+        "-- id + b = the real item number and the variant number of gear with random properties (the key is then\n"
+        "-- b * 1000000 + id), cl / sc = class and subclass, l = the cheapest\n"
         "-- prices {price, pieces, price, pieces...}, m = cheapest lot, q = pieces on sale, n = different prices,\n"
         "-- w = where the wall starts, s = pieces sold per day, v = their average price, c = pieces taken down\n"
         "-- per day, a = pieces newly put on sale per day, k = sold in stacks, d = by day {day, price, pieces, sold, ...}, h = by snapshot {time, price,\n"

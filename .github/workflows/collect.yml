@@ -35,6 +35,7 @@ jobs:
         run: |
           until=$((SECONDS + 330 * 60))
           while [ "$SECONDS" -lt "$until" ]; do
+            git pull --quiet --ff-only || true  # a newer collector is picked up within ten minutes
             bash cycle.sh || true
             sleep 600
           done
