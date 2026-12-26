@@ -1,0 +1,1475 @@
+10.12 21:48:25 comm new snapshot, 182937 lots, 1.00 h since the last one, 325212 pieces sold, 115277 taken down
+10.12 21:48:27 items new snapshot, 230571 lots, 1.00 h since the last one, 7326 pieces sold, 3206 taken down
+10.12 21:48:37 names: 38 learned, 13 unknown to Blizzard, 0 failed, 0 left for later
+10.12 21:48:37 wrote data/Data.lua 7422 items
+10.12 22:40:42 comm new snapshot, 192379 lots, 1.00 h since the last one, 352503 pieces sold, 103655 taken down
+10.12 22:40:44 items new snapshot, 244808 lots, 1.00 h since the last one, 6013 pieces sold, 3384 taken down
+10.12 22:40:55 names: 15 learned, 25 unknown to Blizzard, 0 failed, 0 left for later
+10.12 22:40:55 wrote data/Data.lua 7450 items
+10.12 23:41:21 comm new snapshot, 191435 lots, 0.99 h since the last one, 342549 pieces sold, 91390 taken down
+10.12 23:41:24 items new snapshot, 248285 lots, 0.99 h since the last one, 7626 pieces sold, 3167 taken down
+10.12 23:41:31 names: 10 learned, 9 unknown to Blizzard, 0 failed, 0 left for later
+10.12 23:41:31 wrote data/Data.lua 7457 items
+11.12 00:41:56 comm new snapshot, 187593 lots, 0.99 h since the last one, 383981 pieces sold, 105494 taken down
+11.12 00:41:59 items new snapshot, 240462 lots, 0.99 h since the last one, 7770 pieces sold, 2538 taken down
+11.12 00:42:05 names: 6 learned, 7 unknown to Blizzard, 0 failed, 0 left for later
+11.12 00:42:05 wrote data/Data.lua 7455 items
+11.12 01:42:30 comm new snapshot, 177389 lots, 1.00 h since the last one, 394816 pieces sold, 73505 taken down
+11.12 01:42:33 items new snapshot, 228915 lots, 1.00 h since the last one, 6352 pieces sold, 1898 taken down
+11.12 01:42:37 names: 3 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+11.12 01:42:37 wrote data/Data.lua 7457 items
+11.12 02:43:02 comm new snapshot, 162094 lots, 1.00 h since the last one, 308204 pieces sold, 77807 taken down
+11.12 02:43:04 items new snapshot, 214194 lots, 1.00 h since the last one, 4643 pieces sold, 1212 taken down
+11.12 02:43:08 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+11.12 02:43:08 wrote data/Data.lua 7453 items
+11.12 03:43:41 comm new snapshot, 149084 lots, 1.00 h since the last one, 188592 pieces sold, 34241 taken down
+11.12 03:43:42 items new snapshot, 198306 lots, 1.00 h since the last one, 3379 pieces sold, 839 taken down
+11.12 03:43:45 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 03:43:46 wrote data/Data.lua 7443 items
+11.12 04:44:06 comm new snapshot, 134569 lots, 1.00 h since the last one, 152718 pieces sold, 24747 taken down
+11.12 04:44:07 items new snapshot, 180024 lots, 1.00 h since the last one, 3543 pieces sold, 813 taken down
+11.12 04:44:10 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+11.12 04:44:10 wrote data/Data.lua 7431 items
+11.12 05:44:29 comm new snapshot, 119595 lots, 1.00 h since the last one, 122569 pieces sold, 19118 taken down
+11.12 05:44:31 items new snapshot, 161620 lots, 1.00 h since the last one, 3264 pieces sold, 699 taken down
+11.12 05:44:33 wrote data/Data.lua 7427 items
+11.12 06:44:52 comm new snapshot, 108632 lots, 1.00 h since the last one, 157998 pieces sold, 15390 taken down
+11.12 06:44:53 items new snapshot, 146157 lots, 1.00 h since the last one, 3318 pieces sold, 807 taken down
+11.12 06:44:55 names: 4 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+11.12 06:44:56 wrote data/Data.lua 7422 items
+11.12 07:45:14 comm new snapshot, 97877 lots, 1.00 h since the last one, 224769 pieces sold, 12931 taken down
+11.12 07:45:16 items new snapshot, 138384 lots, 1.00 h since the last one, 3740 pieces sold, 1036 taken down
+11.12 07:45:18 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+11.12 07:45:18 wrote data/Data.lua 7425 items
+11.12 08:45:36 comm new snapshot, 97436 lots, 1.00 h since the last one, 170697 pieces sold, 21285 taken down
+11.12 08:45:38 items new snapshot, 137302 lots, 1.00 h since the last one, 5088 pieces sold, 1213 taken down
+11.12 08:45:40 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+11.12 08:45:40 wrote data/Data.lua 7436 items
+11.12 09:46:08 comm new snapshot, 105763 lots, 1.00 h since the last one, 199842 pieces sold, 31723 taken down
+11.12 09:46:09 items new snapshot, 142036 lots, 1.00 h since the last one, 4779 pieces sold, 1524 taken down
+11.12 09:46:12 names: 3 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 09:46:12 wrote data/Data.lua 7446 items
+11.12 10:46:34 comm new snapshot, 112493 lots, 1.00 h since the last one, 301254 pieces sold, 38812 taken down
+11.12 10:46:35 items new snapshot, 152142 lots, 1.00 h since the last one, 5356 pieces sold, 1582 taken down
+11.12 10:46:38 names: 7 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 10:46:38 wrote data/Data.lua 7475 items
+11.12 11:46:58 comm new snapshot, 119886 lots, 1.00 h since the last one, 271755 pieces sold, 69304 taken down
+11.12 11:47:00 items new snapshot, 164471 lots, 1.00 h since the last one, 4863 pieces sold, 1827 taken down
+11.12 11:47:02 names: 2 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+11.12 11:47:03 wrote data/Data.lua 7483 items
+11.12 12:47:23 comm new snapshot, 128211 lots, 1.00 h since the last one, 278144 pieces sold, 52884 taken down
+11.12 12:47:24 items new snapshot, 174500 lots, 1.00 h since the last one, 5675 pieces sold, 2052 taken down
+11.12 12:47:26 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 12:47:27 wrote data/Data.lua 7485 items
+11.12 13:37:44 comm new snapshot, 131601 lots, 1.00 h since the last one, 345297 pieces sold, 49819 taken down
+11.12 13:37:46 items new snapshot, 185936 lots, 1.00 h since the last one, 6106 pieces sold, 2097 taken down
+11.12 13:37:49 names: 9 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+11.12 13:37:49 wrote data/Data.lua 7503 items
+11.12 14:38:21 comm new snapshot, 136223 lots, 1.00 h since the last one, 288320 pieces sold, 89057 taken down
+11.12 14:38:22 items new snapshot, 193603 lots, 1.00 h since the last one, 7033 pieces sold, 2662 taken down
+11.12 14:38:26 names: 5 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 14:38:26 wrote data/Data.lua 7518 items
+11.12 15:38:48 comm new snapshot, 136617 lots, 1.00 h since the last one, 419635 pieces sold, 78806 taken down
+11.12 15:38:50 items new snapshot, 200766 lots, 1.00 h since the last one, 6957 pieces sold, 2756 taken down
+11.12 15:38:54 names: 2 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+11.12 15:38:54 wrote data/Data.lua 7522 items
+11.12 16:39:16 comm new snapshot, 141196 lots, 1.00 h since the last one, 267865 pieces sold, 48850 taken down
+11.12 16:39:18 items new snapshot, 206564 lots, 1.00 h since the last one, 7524 pieces sold, 3030 taken down
+11.12 16:39:22 names: 2 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+11.12 16:39:22 wrote data/Data.lua 7517 items
+11.12 17:39:44 comm new snapshot, 143748 lots, 1.00 h since the last one, 354334 pieces sold, 70710 taken down
+11.12 17:39:46 items new snapshot, 211781 lots, 1.00 h since the last one, 8315 pieces sold, 2745 taken down
+11.12 17:39:49 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+11.12 17:39:50 wrote data/Data.lua 7522 items
+11.12 18:40:12 comm new snapshot, 142509 lots, 1.00 h since the last one, 324293 pieces sold, 69904 taken down
+11.12 18:40:14 items new snapshot, 215589 lots, 1.00 h since the last one, 8446 pieces sold, 3028 taken down
+11.12 18:40:18 names: 3 learned, 5 unknown to Blizzard, 0 failed, 0 left for later
+11.12 18:40:18 wrote data/Data.lua 7533 items
+11.12 19:40:41 comm new snapshot, 146987 lots, 1.00 h since the last one, 374028 pieces sold, 58826 taken down
+11.12 19:40:43 items new snapshot, 219146 lots, 1.00 h since the last one, 7867 pieces sold, 3423 taken down
+11.12 19:40:46 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 19:40:47 wrote data/Data.lua 7547 items
+11.12 20:15:28 names: 2400 learned, 0 unknown to Blizzard, 0 failed, 1886 left for later
+11.12 20:15:28 wrote data/Data.lua 7547 items
+11.12 20:28:59 names: 1886 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+11.12 20:28:59 wrote data/Data.lua 7547 items
+11.12 20:39:08 comm new snapshot, 153494 lots, 1.00 h since the last one, 351878 pieces sold, 61030 taken down
+11.12 20:39:09 items first snapshot, 223263 lots
+11.12 20:39:15 names: 24 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+11.12 20:39:15 wrote data/Data.lua 35423 items
+11.12 21:39:39 comm new snapshot, 166571 lots, 1.00 h since the last one, 344022 pieces sold, 67446 taken down
+11.12 21:39:41 items new snapshot, 226888 lots, 1.00 h since the last one, 10351 pieces sold, 919 taken down
+11.12 21:39:47 names: 29 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+11.12 21:39:48 wrote data/Data.lua 36739 items
+11.12 22:40:12 comm new snapshot, 173495 lots, 1.00 h since the last one, 385825 pieces sold, 70116 taken down
+11.12 22:40:14 items new snapshot, 234163 lots, 1.00 h since the last one, 9529 pieces sold, 919 taken down
+11.12 22:40:18 names: 9 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+11.12 22:40:19 wrote data/Data.lua 37982 items
+11.12 23:40:43 comm new snapshot, 170593 lots, 0.99 h since the last one, 404363 pieces sold, 85067 taken down
+11.12 23:40:45 items new snapshot, 236937 lots, 0.99 h since the last one, 8783 pieces sold, 918 taken down
+11.12 23:40:50 names: 17 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+11.12 23:40:51 wrote data/Data.lua 39056 items
+12.12 00:41:15 comm new snapshot, 167018 lots, 1.00 h since the last one, 248786 pieces sold, 71204 taken down
+12.12 00:41:17 items new snapshot, 234480 lots, 1.00 h since the last one, 8855 pieces sold, 645 taken down
+12.12 00:41:21 names: 7 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 00:41:22 wrote data/Data.lua 39618 items
+12.12 01:42:02 comm new snapshot, 157511 lots, 1.00 h since the last one, 269430 pieces sold, 97925 taken down
+12.12 01:42:05 items new snapshot, 225539 lots, 1.00 h since the last one, 8200 pieces sold, 554 taken down
+12.12 01:42:09 wrote data/Data.lua 39751 items
+12.12 02:42:35 comm new snapshot, 149763 lots, 1.00 h since the last one, 273574 pieces sold, 53987 taken down
+12.12 02:42:37 items new snapshot, 212511 lots, 1.00 h since the last one, 6595 pieces sold, 516 taken down
+12.12 02:42:41 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 02:42:42 wrote data/Data.lua 39565 items
+12.12 03:43:10 comm new snapshot, 135136 lots, 1.00 h since the last one, 236108 pieces sold, 26631 taken down
+12.12 03:43:11 items new snapshot, 196216 lots, 1.00 h since the last one, 5114 pieces sold, 180 taken down
+12.12 03:43:15 wrote data/Data.lua 39079 items
+12.12 04:43:40 comm new snapshot, 119794 lots, 1.00 h since the last one, 161772 pieces sold, 21042 taken down
+12.12 04:43:42 items new snapshot, 180873 lots, 1.00 h since the last one, 4592 pieces sold, 165 taken down
+12.12 04:43:45 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 04:43:46 wrote data/Data.lua 38530 items
+12.12 05:44:10 comm new snapshot, 106696 lots, 1.00 h since the last one, 230736 pieces sold, 27440 taken down
+12.12 05:44:13 items new snapshot, 165678 lots, 1.00 h since the last one, 3722 pieces sold, 81 taken down
+12.12 05:44:16 wrote data/Data.lua 37746 items
+12.12 06:44:40 comm new snapshot, 95468 lots, 1.00 h since the last one, 144296 pieces sold, 17004 taken down
+12.12 06:44:41 items new snapshot, 150745 lots, 1.00 h since the last one, 4192 pieces sold, 215 taken down
+12.12 06:44:45 names: 6 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 06:44:46 wrote data/Data.lua 36911 items
+12.12 07:45:25 comm new snapshot, 89135 lots, 1.00 h since the last one, 172736 pieces sold, 17600 taken down
+12.12 07:45:27 items new snapshot, 141536 lots, 1.00 h since the last one, 4835 pieces sold, 166 taken down
+12.12 07:45:30 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 07:45:31 wrote data/Data.lua 36380 items
+12.12 08:45:55 comm new snapshot, 93085 lots, 1.00 h since the last one, 148613 pieces sold, 15115 taken down
+12.12 08:45:57 items new snapshot, 137577 lots, 1.00 h since the last one, 6983 pieces sold, 450 taken down
+12.12 08:45:59 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 08:46:00 wrote data/Data.lua 36320 items
+12.12 09:46:24 comm new snapshot, 99476 lots, 1.00 h since the last one, 189123 pieces sold, 50627 taken down
+12.12 09:46:26 items new snapshot, 143981 lots, 1.00 h since the last one, 6280 pieces sold, 647 taken down
+12.12 09:46:28 names: 4 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 09:46:29 wrote data/Data.lua 36810 items
+12.12 10:46:53 comm new snapshot, 108713 lots, 1.00 h since the last one, 216840 pieces sold, 31527 taken down
+12.12 10:46:55 items new snapshot, 152605 lots, 1.00 h since the last one, 8528 pieces sold, 596 taken down
+12.12 10:46:57 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 10:46:58 wrote data/Data.lua 37756 items
+12.12 11:47:23 comm new snapshot, 119091 lots, 1.00 h since the last one, 216790 pieces sold, 61830 taken down
+12.12 11:47:25 items new snapshot, 165968 lots, 1.00 h since the last one, 9140 pieces sold, 753 taken down
+12.12 11:47:28 names: 4 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 11:47:29 wrote data/Data.lua 39083 items
+12.12 12:37:51 comm new snapshot, 123878 lots, 1.00 h since the last one, 323282 pieces sold, 43243 taken down
+12.12 12:37:53 items new snapshot, 178194 lots, 1.00 h since the last one, 9442 pieces sold, 1059 taken down
+12.12 12:37:56 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 12:37:57 wrote data/Data.lua 40024 items
+12.12 13:38:36 comm new snapshot, 132955 lots, 1.00 h since the last one, 320480 pieces sold, 59001 taken down
+12.12 13:38:38 items new snapshot, 190981 lots, 1.00 h since the last one, 9198 pieces sold, 738 taken down
+12.12 13:38:42 names: 1 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+12.12 13:38:43 wrote data/Data.lua 40942 items
+12.12 14:39:09 comm new snapshot, 137980 lots, 1.00 h since the last one, 418180 pieces sold, 46758 taken down
+12.12 14:39:11 items new snapshot, 203480 lots, 1.00 h since the last one, 9316 pieces sold, 995 taken down
+12.12 14:39:15 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 14:39:16 wrote data/Data.lua 41788 items
+12.12 15:39:41 comm new snapshot, 142336 lots, 1.00 h since the last one, 262754 pieces sold, 48234 taken down
+12.12 15:39:43 items new snapshot, 210005 lots, 1.00 h since the last one, 9229 pieces sold, 1019 taken down
+12.12 15:39:47 names: 4 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 15:39:48 wrote data/Data.lua 42437 items
+12.12 16:40:14 comm new snapshot, 144739 lots, 1.00 h since the last one, 311617 pieces sold, 71565 taken down
+12.12 16:40:15 items new snapshot, 215822 lots, 1.00 h since the last one, 9696 pieces sold, 890 taken down
+12.12 16:40:19 names: 3 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 16:40:20 wrote data/Data.lua 42909 items
+12.12 17:40:46 comm new snapshot, 141999 lots, 1.00 h since the last one, 378004 pieces sold, 51986 taken down
+12.12 17:40:48 items new snapshot, 219596 lots, 1.00 h since the last one, 9468 pieces sold, 1242 taken down
+12.12 17:40:52 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 17:40:53 wrote data/Data.lua 43433 items
+12.12 18:41:32 comm new snapshot, 144406 lots, 1.00 h since the last one, 409919 pieces sold, 46444 taken down
+12.12 18:41:34 items new snapshot, 221166 lots, 1.00 h since the last one, 10914 pieces sold, 1033 taken down
+12.12 18:41:38 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+12.12 18:41:40 wrote data/Data.lua 43885 items
+12.12 19:42:09 comm new snapshot, 145746 lots, 1.00 h since the last one, 352055 pieces sold, 45003 taken down
+12.12 19:42:11 items new snapshot, 217532 lots, 1.00 h since the last one, 12568 pieces sold, 1051 taken down
+12.12 19:42:15 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+12.12 19:42:17 wrote data/Data.lua 44078 items
+12.12 20:42:46 comm new snapshot, 150270 lots, 1.00 h since the last one, 420776 pieces sold, 51857 taken down
+12.12 20:42:49 items new snapshot, 218018 lots, 1.00 h since the last one, 11073 pieces sold, 881 taken down
+12.12 20:42:53 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 20:42:54 wrote data/Data.lua 44396 items
+12.12 21:43:23 comm new snapshot, 158064 lots, 1.00 h since the last one, 344492 pieces sold, 55252 taken down
+12.12 21:43:26 items new snapshot, 219428 lots, 1.00 h since the last one, 11202 pieces sold, 835 taken down
+12.12 21:43:32 names: 16 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 21:43:34 wrote data/Data.lua 44763 items
+12.12 22:44:02 comm new snapshot, 160755 lots, 1.00 h since the last one, 266439 pieces sold, 55514 taken down
+12.12 22:44:05 items new snapshot, 222592 lots, 1.00 h since the last one, 11040 pieces sold, 701 taken down
+12.12 22:44:09 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 22:44:11 wrote data/Data.lua 45231 items
+12.12 23:44:40 comm new snapshot, 159894 lots, 1.00 h since the last one, 374739 pieces sold, 60898 taken down
+12.12 23:44:43 items new snapshot, 224461 lots, 1.00 h since the last one, 10453 pieces sold, 774 taken down
+12.12 23:44:47 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+12.12 23:44:48 wrote data/Data.lua 45479 items
+13.12 00:45:30 comm new snapshot, 157363 lots, 0.99 h since the last one, 321984 pieces sold, 43486 taken down
+13.12 00:45:32 items new snapshot, 218340 lots, 0.99 h since the last one, 10683 pieces sold, 1047 taken down
+13.12 00:45:36 names: 8 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 00:45:38 wrote data/Data.lua 45720 items
+13.12 02:06:20 comm new snapshot, 148616 lots, 1.43 h since the last one, 219940 pieces sold, 15958 taken down
+13.12 02:06:23 items new snapshot, 195538 lots, 1.43 h since the last one, 9024 pieces sold, 611 taken down
+13.12 02:06:27 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 02:06:28 wrote data/Data.lua 45393 items
+13.12 03:07:02 comm new snapshot, 137648 lots, 1.00 h since the last one, 162358 pieces sold, 7683 taken down
+13.12 03:07:04 items new snapshot, 179945 lots, 1.00 h since the last one, 7335 pieces sold, 325 taken down
+13.12 03:07:09 wrote data/Data.lua 45026 items
+13.12 04:07:42 comm new snapshot, 125815 lots, 1.00 h since the last one, 232658 pieces sold, 48185 taken down
+13.12 04:07:44 items new snapshot, 167720 lots, 1.00 h since the last one, 5182 pieces sold, 232 taken down
+13.12 04:07:48 names: 10 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 04:07:50 wrote data/Data.lua 44746 items
+13.12 05:08:22 comm new snapshot, 113304 lots, 1.00 h since the last one, 220998 pieces sold, 20503 taken down
+13.12 05:08:24 items new snapshot, 153180 lots, 1.00 h since the last one, 5195 pieces sold, 263 taken down
+13.12 05:08:28 wrote data/Data.lua 44307 items
+13.12 06:09:10 comm new snapshot, 100733 lots, 1.00 h since the last one, 185013 pieces sold, 12332 taken down
+13.12 06:09:12 items new snapshot, 139439 lots, 1.00 h since the last one, 4027 pieces sold, 265 taken down
+13.12 06:09:15 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 06:09:16 wrote data/Data.lua 43763 items
+13.12 07:09:42 comm new snapshot, 94118 lots, 1.00 h since the last one, 136265 pieces sold, 14034 taken down
+13.12 07:09:44 items new snapshot, 128150 lots, 1.00 h since the last one, 4887 pieces sold, 166 taken down
+13.12 07:09:47 wrote data/Data.lua 43462 items
+13.12 08:10:11 comm new snapshot, 90356 lots, 1.00 h since the last one, 171515 pieces sold, 33103 taken down
+13.12 08:10:13 items new snapshot, 125398 lots, 1.00 h since the last one, 5968 pieces sold, 273 taken down
+13.12 08:10:16 wrote data/Data.lua 43304 items
+13.12 09:10:41 comm new snapshot, 91237 lots, 1.00 h since the last one, 236367 pieces sold, 19509 taken down
+13.12 09:10:43 items new snapshot, 131148 lots, 1.00 h since the last one, 7088 pieces sold, 471 taken down
+13.12 09:10:46 wrote data/Data.lua 43570 items
+13.12 10:11:11 comm new snapshot, 102650 lots, 1.00 h since the last one, 273083 pieces sold, 30314 taken down
+13.12 10:11:13 items new snapshot, 150221 lots, 1.00 h since the last one, 6794 pieces sold, 494 taken down
+13.12 10:11:16 wrote data/Data.lua 44457 items
+13.12 11:11:52 comm new snapshot, 113522 lots, 1.01 h since the last one, 299715 pieces sold, 81765 taken down
+13.12 11:11:54 items new snapshot, 166845 lots, 1.01 h since the last one, 8642 pieces sold, 648 taken down
+13.12 11:11:58 names: 7 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 11:12:00 wrote data/Data.lua 45068 items
+13.12 12:12:30 comm new snapshot, 127651 lots, 1.01 h since the last one, 325131 pieces sold, 82405 taken down
+13.12 12:12:32 items new snapshot, 184101 lots, 1.01 h since the last one, 8851 pieces sold, 720 taken down
+13.12 12:12:37 wrote data/Data.lua 45650 items
+13.12 13:13:02 comm new snapshot, 136201 lots, 1.01 h since the last one, 336625 pieces sold, 77000 taken down
+13.12 13:13:04 items new snapshot, 200139 lots, 1.01 h since the last one, 10314 pieces sold, 1148 taken down
+13.12 13:13:08 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+13.12 13:13:10 wrote data/Data.lua 46249 items
+13.12 14:13:35 comm new snapshot, 143583 lots, 1.00 h since the last one, 349399 pieces sold, 72763 taken down
+13.12 14:13:37 items new snapshot, 215361 lots, 1.00 h since the last one, 9691 pieces sold, 1364 taken down
+13.12 14:13:42 wrote data/Data.lua 46831 items
+13.12 15:14:08 comm new snapshot, 147453 lots, 1.00 h since the last one, 361360 pieces sold, 66889 taken down
+13.12 15:14:10 items new snapshot, 228981 lots, 1.00 h since the last one, 10328 pieces sold, 1080 taken down
+13.12 15:14:15 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 15:14:16 wrote data/Data.lua 47310 items
+13.12 16:14:43 comm new snapshot, 147957 lots, 1.01 h since the last one, 420721 pieces sold, 52789 taken down
+13.12 16:14:45 items new snapshot, 236964 lots, 1.01 h since the last one, 10823 pieces sold, 1317 taken down
+13.12 16:14:49 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 16:14:51 wrote data/Data.lua 47604 items
+13.12 17:15:34 comm new snapshot, 150939 lots, 1.00 h since the last one, 375873 pieces sold, 63619 taken down
+13.12 17:15:36 items new snapshot, 242168 lots, 1.00 h since the last one, 10670 pieces sold, 1222 taken down
+13.12 17:15:42 wrote data/Data.lua 47909 items
+13.12 18:16:18 comm new snapshot, 144348 lots, 1.00 h since the last one, 383223 pieces sold, 84007 taken down
+13.12 18:16:21 items new snapshot, 243357 lots, 1.00 h since the last one, 10837 pieces sold, 1170 taken down
+13.12 18:16:26 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 18:16:27 wrote data/Data.lua 48080 items
+13.12 19:06:58 comm new snapshot, 143800 lots, 0.99 h since the last one, 359996 pieces sold, 81232 taken down
+13.12 19:07:01 items new snapshot, 246533 lots, 0.99 h since the last one, 9768 pieces sold, 2137 taken down
+13.12 19:07:06 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 19:07:08 wrote data/Data.lua 48318 items
+13.12 20:07:44 comm new snapshot, 144663 lots, 1.00 h since the last one, 369381 pieces sold, 59180 taken down
+13.12 20:07:47 items new snapshot, 249407 lots, 1.00 h since the last one, 11776 pieces sold, 2221 taken down
+13.12 20:07:52 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+13.12 20:07:53 wrote data/Data.lua 48599 items
+13.12 21:08:30 comm new snapshot, 150293 lots, 1.00 h since the last one, 300292 pieces sold, 62788 taken down
+13.12 21:08:33 items new snapshot, 250522 lots, 1.00 h since the last one, 11714 pieces sold, 1930 taken down
+13.12 21:08:38 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+13.12 21:08:40 wrote data/Data.lua 48879 items
+13.12 22:09:28 comm new snapshot, 155243 lots, 1.00 h since the last one, 391591 pieces sold, 79747 taken down
+13.12 22:09:30 items new snapshot, 250025 lots, 1.00 h since the last one, 11734 pieces sold, 2007 taken down
+13.12 22:09:35 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+13.12 22:09:36 wrote data/Data.lua 49100 items
+13.12 23:10:06 comm new snapshot, 160874 lots, 0.99 h since the last one, 330896 pieces sold, 75943 taken down
+13.12 23:10:08 items new snapshot, 247190 lots, 0.99 h since the last one, 12363 pieces sold, 1787 taken down
+13.12 23:10:13 wrote data/Data.lua 49335 items
+14.12 00:10:42 comm new snapshot, 162858 lots, 0.97 h since the last one, 311216 pieces sold, 130234 taken down
+14.12 00:10:44 items new snapshot, 237583 lots, 0.97 h since the last one, 12714 pieces sold, 1219 taken down
+14.12 00:10:49 names: 2 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+14.12 00:10:50 wrote data/Data.lua 49456 items
+14.12 01:11:20 comm new snapshot, 156172 lots, 0.99 h since the last one, 300097 pieces sold, 96148 taken down
+14.12 01:11:22 items new snapshot, 222271 lots, 0.99 h since the last one, 10421 pieces sold, 475 taken down
+14.12 01:11:27 wrote data/Data.lua 49326 items
+14.12 02:11:55 comm new snapshot, 146664 lots, 1.00 h since the last one, 344278 pieces sold, 89227 taken down
+14.12 02:11:57 items new snapshot, 208022 lots, 1.00 h since the last one, 7735 pieces sold, 342 taken down
+14.12 02:12:02 wrote data/Data.lua 49095 items
+14.12 03:12:30 comm new snapshot, 135429 lots, 1.00 h since the last one, 261376 pieces sold, 31251 taken down
+14.12 03:12:32 items new snapshot, 189612 lots, 1.00 h since the last one, 5226 pieces sold, 260 taken down
+14.12 03:12:35 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+14.12 03:12:37 wrote data/Data.lua 48830 items
+14.12 04:13:16 comm new snapshot, 123299 lots, 1.00 h since the last one, 188331 pieces sold, 39550 taken down
+14.12 04:13:18 items new snapshot, 170709 lots, 1.00 h since the last one, 4352 pieces sold, 246 taken down
+14.12 04:13:21 wrote data/Data.lua 48466 items
+14.12 05:03:43 comm new snapshot, 112521 lots, 1.00 h since the last one, 216827 pieces sold, 13758 taken down
+14.12 05:03:44 items new snapshot, 153045 lots, 1.00 h since the last one, 3963 pieces sold, 289 taken down
+14.12 05:03:47 wrote data/Data.lua 48110 items
+14.12 06:04:11 comm new snapshot, 99722 lots, 1.00 h since the last one, 165250 pieces sold, 13878 taken down
+14.12 06:04:12 items new snapshot, 139730 lots, 1.00 h since the last one, 3522 pieces sold, 194 taken down
+14.12 06:04:14 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+14.12 06:04:15 wrote data/Data.lua 47790 items
+14.12 07:04:38 comm new snapshot, 90511 lots, 1.00 h since the last one, 175544 pieces sold, 20525 taken down
+14.12 07:04:39 items new snapshot, 131273 lots, 1.00 h since the last one, 3543 pieces sold, 167 taken down
+14.12 07:04:42 wrote data/Data.lua 47462 items
+14.12 08:05:06 comm new snapshot, 83723 lots, 1.00 h since the last one, 240839 pieces sold, 23294 taken down
+14.12 08:05:07 items new snapshot, 127509 lots, 1.00 h since the last one, 5809 pieces sold, 256 taken down
+14.12 08:05:10 wrote data/Data.lua 47355 items
+14.12 09:05:32 comm new snapshot, 86469 lots, 1.00 h since the last one, 262671 pieces sold, 18621 taken down
+14.12 09:05:34 items new snapshot, 130128 lots, 1.00 h since the last one, 6026 pieces sold, 377 taken down
+14.12 09:05:36 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 09:05:37 wrote data/Data.lua 47545 items
+14.12 10:06:17 comm new snapshot, 93204 lots, 1.00 h since the last one, 294030 pieces sold, 36254 taken down
+14.12 10:06:19 items new snapshot, 136972 lots, 1.00 h since the last one, 5627 pieces sold, 371 taken down
+14.12 10:06:21 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 10:06:22 wrote data/Data.lua 47788 items
+14.12 11:06:53 comm new snapshot, 102191 lots, 1.00 h since the last one, 275849 pieces sold, 47932 taken down
+14.12 11:06:54 items new snapshot, 143604 lots, 1.00 h since the last one, 7980 pieces sold, 458 taken down
+14.12 11:06:57 wrote data/Data.lua 48090 items
+14.12 12:07:24 comm new snapshot, 111954 lots, 1.00 h since the last one, 290291 pieces sold, 66657 taken down
+14.12 12:07:26 items new snapshot, 154044 lots, 1.00 h since the last one, 6778 pieces sold, 586 taken down
+14.12 12:07:29 wrote data/Data.lua 48361 items
+14.12 13:07:56 comm new snapshot, 117423 lots, 1.00 h since the last one, 234987 pieces sold, 43616 taken down
+14.12 13:07:58 items new snapshot, 162917 lots, 1.00 h since the last one, 6612 pieces sold, 670 taken down
+14.12 13:08:01 wrote data/Data.lua 48576 items
+14.12 14:08:36 comm new snapshot, 124429 lots, 1.00 h since the last one, 242412 pieces sold, 82836 taken down
+14.12 14:08:38 items new snapshot, 174048 lots, 1.00 h since the last one, 6615 pieces sold, 896 taken down
+14.12 14:08:40 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 14:08:42 wrote data/Data.lua 48856 items
+14.12 15:09:21 comm new snapshot, 131485 lots, 1.00 h since the last one, 283594 pieces sold, 66856 taken down
+14.12 15:09:22 items new snapshot, 182306 lots, 1.00 h since the last one, 9385 pieces sold, 972 taken down
+14.12 15:09:28 wrote data/Data.lua 49039 items
+14.12 16:09:59 comm new snapshot, 132399 lots, 1.00 h since the last one, 316774 pieces sold, 64080 taken down
+14.12 16:10:01 items new snapshot, 193061 lots, 1.00 h since the last one, 8007 pieces sold, 1062 taken down
+14.12 16:10:07 wrote data/Data.lua 49254 items
+14.12 17:10:39 comm new snapshot, 133756 lots, 1.01 h since the last one, 475171 pieces sold, 50726 taken down
+14.12 17:10:41 items new snapshot, 201617 lots, 1.01 h since the last one, 9097 pieces sold, 1260 taken down
+14.12 17:10:45 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 17:10:47 wrote data/Data.lua 49460 items
+14.12 18:11:19 comm new snapshot, 137693 lots, 1.01 h since the last one, 357725 pieces sold, 68317 taken down
+14.12 18:11:21 items new snapshot, 210275 lots, 1.01 h since the last one, 10341 pieces sold, 1208 taken down
+14.12 18:11:25 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 18:11:27 wrote data/Data.lua 49641 items
+14.12 19:11:58 comm new snapshot, 145289 lots, 0.98 h since the last one, 335444 pieces sold, 55977 taken down
+14.12 19:12:00 items new snapshot, 218363 lots, 0.98 h since the last one, 8686 pieces sold, 992 taken down
+14.12 19:12:06 wrote data/Data.lua 49850 items
+14.12 20:12:35 comm new snapshot, 153977 lots, 1.00 h since the last one, 294247 pieces sold, 95367 taken down
+14.12 20:12:37 items new snapshot, 225166 lots, 1.00 h since the last one, 8835 pieces sold, 791 taken down
+14.12 20:12:41 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 20:12:44 wrote data/Data.lua 50071 items
+14.12 21:13:22 comm new snapshot, 162545 lots, 1.00 h since the last one, 425064 pieces sold, 72168 taken down
+14.12 21:13:23 items new snapshot, 236851 lots, 1.00 h since the last one, 9423 pieces sold, 977 taken down
+14.12 21:13:27 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+14.12 21:13:29 wrote data/Data.lua 50310 items
+14.12 22:13:59 comm new snapshot, 172267 lots, 1.00 h since the last one, 352801 pieces sold, 60448 taken down
+14.12 22:14:01 items new snapshot, 245706 lots, 1.00 h since the last one, 10354 pieces sold, 1112 taken down
+14.12 22:14:04 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 22:14:06 wrote data/Data.lua 50606 items
+14.12 23:04:33 comm new snapshot, 170850 lots, 1.00 h since the last one, 469062 pieces sold, 112039 taken down
+14.12 23:04:35 items new snapshot, 250202 lots, 1.00 h since the last one, 9221 pieces sold, 990 taken down
+14.12 23:04:39 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+14.12 23:04:41 wrote data/Data.lua 50768 items
+15.12 00:05:10 comm new snapshot, 165436 lots, 0.99 h since the last one, 357789 pieces sold, 98482 taken down
+15.12 00:05:12 items new snapshot, 246213 lots, 0.99 h since the last one, 8683 pieces sold, 666 taken down
+15.12 00:05:16 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+15.12 00:05:18 wrote data/Data.lua 50834 items
+15.12 01:05:47 comm new snapshot, 158555 lots, 1.00 h since the last one, 278986 pieces sold, 52257 taken down
+15.12 01:05:49 items new snapshot, 233684 lots, 1.00 h since the last one, 7173 pieces sold, 633 taken down
+15.12 01:05:54 wrote data/Data.lua 50699 items
+15.12 02:06:38 comm new snapshot, 143847 lots, 1.00 h since the last one, 212636 pieces sold, 95798 taken down
+15.12 02:06:40 items new snapshot, 217033 lots, 1.00 h since the last one, 6466 pieces sold, 260 taken down
+15.12 02:06:45 wrote data/Data.lua 50550 items
+15.12 03:07:16 comm new snapshot, 132897 lots, 1.00 h since the last one, 197123 pieces sold, 40929 taken down
+15.12 03:07:18 items new snapshot, 200203 lots, 1.00 h since the last one, 5597 pieces sold, 327 taken down
+15.12 03:07:23 wrote data/Data.lua 50367 items
+15.12 04:07:51 comm new snapshot, 119644 lots, 1.00 h since the last one, 191815 pieces sold, 16070 taken down
+15.12 04:07:53 items new snapshot, 183215 lots, 1.00 h since the last one, 3833 pieces sold, 261 taken down
+15.12 04:07:57 wrote data/Data.lua 50142 items
+15.12 05:08:26 comm new snapshot, 105404 lots, 1.00 h since the last one, 154139 pieces sold, 12776 taken down
+15.12 05:08:27 items new snapshot, 165957 lots, 1.00 h since the last one, 3628 pieces sold, 122 taken down
+15.12 05:08:31 names: 5 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 05:08:33 wrote data/Data.lua 49889 items
+15.12 06:09:00 comm new snapshot, 94112 lots, 1.00 h since the last one, 135339 pieces sold, 15440 taken down
+15.12 06:09:02 items new snapshot, 149318 lots, 1.00 h since the last one, 3073 pieces sold, 79 taken down
+15.12 06:09:08 names: 18 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 06:09:10 wrote data/Data.lua 49583 items
+15.12 07:09:42 comm new snapshot, 87529 lots, 1.00 h since the last one, 121809 pieces sold, 17017 taken down
+15.12 07:09:45 items new snapshot, 138156 lots, 1.00 h since the last one, 3454 pieces sold, 136 taken down
+15.12 07:09:49 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 07:09:50 wrote data/Data.lua 49385 items
+15.12 08:10:27 comm new snapshot, 87156 lots, 1.00 h since the last one, 152100 pieces sold, 15663 taken down
+15.12 08:10:29 items new snapshot, 132999 lots, 1.00 h since the last one, 5473 pieces sold, 211 taken down
+15.12 08:10:32 names: 4 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 08:10:34 wrote data/Data.lua 49311 items
+15.12 09:11:02 comm new snapshot, 91630 lots, 1.00 h since the last one, 149569 pieces sold, 24960 taken down
+15.12 09:11:03 items new snapshot, 136279 lots, 1.00 h since the last one, 4826 pieces sold, 291 taken down
+15.12 09:11:07 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+15.12 09:11:09 wrote data/Data.lua 49392 items
+15.12 10:11:36 comm new snapshot, 97692 lots, 1.00 h since the last one, 209693 pieces sold, 47847 taken down
+15.12 10:11:37 items new snapshot, 140247 lots, 1.00 h since the last one, 6809 pieces sold, 686 taken down
+15.12 10:11:41 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+15.12 10:11:43 wrote data/Data.lua 49547 items
+15.12 11:12:11 comm new snapshot, 103371 lots, 1.00 h since the last one, 265834 pieces sold, 46767 taken down
+15.12 11:12:13 items new snapshot, 144147 lots, 1.00 h since the last one, 8793 pieces sold, 530 taken down
+15.12 11:12:18 wrote data/Data.lua 49719 items
+15.12 12:12:47 comm new snapshot, 109943 lots, 1.00 h since the last one, 275877 pieces sold, 56718 taken down
+15.12 12:12:48 items new snapshot, 151071 lots, 1.00 h since the last one, 8063 pieces sold, 561 taken down
+15.12 12:12:54 wrote data/Data.lua 49896 items
+15.12 13:13:42 comm new snapshot, 120971 lots, 1.00 h since the last one, 219671 pieces sold, 58085 taken down
+15.12 13:13:44 items new snapshot, 158870 lots, 1.00 h since the last one, 7780 pieces sold, 438 taken down
+15.12 13:13:47 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 13:13:49 wrote data/Data.lua 50048 items
+15.12 14:04:15 comm new snapshot, 124498 lots, 1.00 h since the last one, 330919 pieces sold, 54859 taken down
+15.12 14:04:16 items new snapshot, 169438 lots, 1.00 h since the last one, 7389 pieces sold, 565 taken down
+15.12 14:04:19 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 14:04:21 wrote data/Data.lua 50322 items
+15.12 15:04:50 comm new snapshot, 130486 lots, 1.00 h since the last one, 389071 pieces sold, 48294 taken down
+15.12 15:04:52 items new snapshot, 179324 lots, 1.00 h since the last one, 7509 pieces sold, 689 taken down
+15.12 15:04:55 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 15:04:57 wrote data/Data.lua 50461 items
+15.12 16:05:28 comm new snapshot, 135695 lots, 1.00 h since the last one, 301498 pieces sold, 60124 taken down
+15.12 16:05:29 items new snapshot, 189117 lots, 1.00 h since the last one, 7005 pieces sold, 823 taken down
+15.12 16:05:33 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+15.12 16:05:35 wrote data/Data.lua 50596 items
+15.12 17:06:06 comm new snapshot, 141771 lots, 1.00 h since the last one, 306750 pieces sold, 76414 taken down
+15.12 17:06:07 items new snapshot, 196721 lots, 1.00 h since the last one, 8467 pieces sold, 944 taken down
+15.12 17:06:11 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 17:06:13 wrote data/Data.lua 50820 items
+15.12 18:06:44 comm new snapshot, 143220 lots, 1.01 h since the last one, 384177 pieces sold, 93001 taken down
+15.12 18:06:45 items new snapshot, 206754 lots, 1.01 h since the last one, 8070 pieces sold, 807 taken down
+15.12 18:06:49 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 18:06:51 wrote data/Data.lua 51021 items
+15.12 19:07:33 comm new snapshot, 148649 lots, 1.00 h since the last one, 408114 pieces sold, 71329 taken down
+15.12 19:07:35 items new snapshot, 215411 lots, 1.00 h since the last one, 8961 pieces sold, 889 taken down
+15.12 19:07:40 wrote data/Data.lua 51195 items
+15.12 20:08:12 comm new snapshot, 153932 lots, 1.00 h since the last one, 317296 pieces sold, 55271 taken down
+15.12 20:08:14 items new snapshot, 222983 lots, 1.00 h since the last one, 10359 pieces sold, 1085 taken down
+15.12 20:08:18 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 20:08:21 wrote data/Data.lua 51399 items
+15.12 21:08:53 comm new snapshot, 161682 lots, 1.00 h since the last one, 269952 pieces sold, 81905 taken down
+15.12 21:08:55 items new snapshot, 229964 lots, 1.00 h since the last one, 9936 pieces sold, 1044 taken down
+15.12 21:09:01 wrote data/Data.lua 51589 items
+15.12 22:09:34 comm new snapshot, 168213 lots, 1.00 h since the last one, 399126 pieces sold, 68521 taken down
+15.12 22:09:36 items new snapshot, 234747 lots, 1.00 h since the last one, 12051 pieces sold, 795 taken down
+15.12 22:09:40 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 22:09:42 wrote data/Data.lua 51688 items
+15.12 23:10:14 comm new snapshot, 160609 lots, 0.99 h since the last one, 282423 pieces sold, 73473 taken down
+15.12 23:10:17 items new snapshot, 237063 lots, 0.99 h since the last one, 10399 pieces sold, 1101 taken down
+15.12 23:10:21 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+15.12 23:10:23 wrote data/Data.lua 51786 items
+16.12 00:11:05 comm new snapshot, 157450 lots, 1.00 h since the last one, 342713 pieces sold, 94261 taken down
+16.12 00:11:06 items new snapshot, 231503 lots, 1.00 h since the last one, 9424 pieces sold, 654 taken down
+16.12 00:11:11 wrote data/Data.lua 51794 items
+16.12 01:11:42 comm new snapshot, 148462 lots, 1.00 h since the last one, 327432 pieces sold, 68235 taken down
+16.12 01:11:43 items new snapshot, 219697 lots, 1.00 h since the last one, 7036 pieces sold, 478 taken down
+16.12 01:11:48 wrote data/Data.lua 51697 items
+16.12 04:02:57 comm new snapshot, 113985 lots, 2.98 h since the last one, 151092 pieces sold, 315 taken down
+16.12 04:02:58 items new snapshot, 162195 lots, 2.98 h since the last one, 2249 pieces sold, 111 taken down
+16.12 04:03:01 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 04:03:03 wrote data/Data.lua 51026 items
+16.12 05:03:34 comm new snapshot, 100798 lots, 1.00 h since the last one, 102525 pieces sold, 1373 taken down
+16.12 05:03:35 items new snapshot, 147465 lots, 1.00 h since the last one, 4029 pieces sold, 134 taken down
+16.12 05:03:38 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 05:03:39 wrote data/Data.lua 50837 items
+16.12 06:04:23 comm new snapshot, 90221 lots, 1.00 h since the last one, 232179 pieces sold, 6770 taken down
+16.12 06:04:25 items new snapshot, 131955 lots, 1.00 h since the last one, 4266 pieces sold, 177 taken down
+16.12 06:04:31 wrote data/Data.lua 50662 items
+16.12 07:05:04 comm new snapshot, 81654 lots, 1.00 h since the last one, 168886 pieces sold, 11592 taken down
+16.12 07:05:05 items new snapshot, 121411 lots, 1.00 h since the last one, 4851 pieces sold, 113 taken down
+16.12 07:05:10 names: 4 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+16.12 07:05:13 wrote data/Data.lua 50528 items
+16.12 08:05:46 comm new snapshot, 78110 lots, 1.00 h since the last one, 148410 pieces sold, 15810 taken down
+16.12 08:05:48 items new snapshot, 121474 lots, 1.00 h since the last one, 5421 pieces sold, 234 taken down
+16.12 08:05:52 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 08:05:55 wrote data/Data.lua 50490 items
+16.12 09:06:32 comm new snapshot, 80378 lots, 1.00 h since the last one, 194181 pieces sold, 33654 taken down
+16.12 09:06:34 items new snapshot, 124790 lots, 1.00 h since the last one, 5700 pieces sold, 183 taken down
+16.12 09:06:39 wrote data/Data.lua 50551 items
+16.12 10:07:13 comm new snapshot, 88853 lots, 1.00 h since the last one, 175608 pieces sold, 31750 taken down
+16.12 10:07:15 items new snapshot, 132758 lots, 1.00 h since the last one, 6819 pieces sold, 297 taken down
+16.12 10:07:19 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 10:07:22 wrote data/Data.lua 50681 items
+16.12 11:07:55 comm new snapshot, 96563 lots, 1.00 h since the last one, 268491 pieces sold, 43549 taken down
+16.12 11:07:57 items new snapshot, 144330 lots, 1.00 h since the last one, 7228 pieces sold, 490 taken down
+16.12 11:08:01 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 11:08:04 wrote data/Data.lua 50858 items
+16.12 12:08:42 comm new snapshot, 106616 lots, 1.00 h since the last one, 199720 pieces sold, 69848 taken down
+16.12 12:08:43 items new snapshot, 153030 lots, 1.00 h since the last one, 7871 pieces sold, 501 taken down
+16.12 12:08:50 wrote data/Data.lua 51002 items
+16.12 13:09:21 comm new snapshot, 115511 lots, 1.00 h since the last one, 307687 pieces sold, 56930 taken down
+16.12 13:09:23 items new snapshot, 163525 lots, 1.00 h since the last one, 6821 pieces sold, 509 taken down
+16.12 13:09:29 wrote data/Data.lua 51139 items
+16.12 14:10:00 comm new snapshot, 119082 lots, 1.00 h since the last one, 380720 pieces sold, 95508 taken down
+16.12 14:10:01 items new snapshot, 172014 lots, 1.00 h since the last one, 7735 pieces sold, 507 taken down
+16.12 14:10:08 wrote data/Data.lua 51294 items
+16.12 15:10:39 comm new snapshot, 125748 lots, 1.00 h since the last one, 230587 pieces sold, 36317 taken down
+16.12 15:10:40 items new snapshot, 179840 lots, 1.00 h since the last one, 7938 pieces sold, 745 taken down
+16.12 15:10:47 wrote data/Data.lua 51467 items
+16.12 16:11:21 comm new snapshot, 129569 lots, 1.00 h since the last one, 258887 pieces sold, 65400 taken down
+16.12 16:11:22 items new snapshot, 187895 lots, 1.00 h since the last one, 7869 pieces sold, 729 taken down
+16.12 16:11:29 wrote data/Data.lua 51615 items
+16.12 17:12:19 comm new snapshot, 133324 lots, 1.00 h since the last one, 430254 pieces sold, 45853 taken down
+16.12 17:12:21 items new snapshot, 194523 lots, 1.00 h since the last one, 9807 pieces sold, 875 taken down
+16.12 17:12:26 wrote data/Data.lua 51721 items
+16.12 18:02:59 comm new snapshot, 137507 lots, 1.00 h since the last one, 376876 pieces sold, 79661 taken down
+16.12 18:03:02 items new snapshot, 202328 lots, 1.00 h since the last one, 8883 pieces sold, 970 taken down
+16.12 18:03:06 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 18:03:08 wrote data/Data.lua 51890 items
+16.12 19:03:38 comm new snapshot, 144380 lots, 1.00 h since the last one, 373959 pieces sold, 89471 taken down
+16.12 19:03:40 items new snapshot, 211651 lots, 1.00 h since the last one, 9172 pieces sold, 730 taken down
+16.12 19:03:45 names: 3 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 19:03:46 wrote data/Data.lua 52060 items
+16.12 20:04:18 comm new snapshot, 150279 lots, 1.00 h since the last one, 343525 pieces sold, 140754 taken down
+16.12 20:04:20 items new snapshot, 218513 lots, 1.00 h since the last one, 10441 pieces sold, 985 taken down
+16.12 20:04:27 names: 17 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 20:04:29 wrote data/Data.lua 52187 items
+16.12 21:05:00 comm new snapshot, 155546 lots, 1.00 h since the last one, 414035 pieces sold, 126307 taken down
+16.12 21:05:03 items new snapshot, 228573 lots, 1.00 h since the last one, 9128 pieces sold, 713 taken down
+16.12 21:05:08 wrote data/Data.lua 52314 items
+16.12 22:05:40 comm new snapshot, 159912 lots, 1.00 h since the last one, 402646 pieces sold, 81362 taken down
+16.12 22:05:42 items new snapshot, 233550 lots, 1.00 h since the last one, 9471 pieces sold, 766 taken down
+16.12 22:05:47 wrote data/Data.lua 52445 items
+16.12 23:06:34 comm new snapshot, 162210 lots, 1.00 h since the last one, 367808 pieces sold, 71671 taken down
+16.12 23:06:36 items new snapshot, 236592 lots, 1.00 h since the last one, 9680 pieces sold, 1002 taken down
+16.12 23:06:41 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+16.12 23:06:43 wrote data/Data.lua 52554 items
+17.12 00:07:21 comm new snapshot, 154813 lots, 1.00 h since the last one, 349953 pieces sold, 72257 taken down
+17.12 00:07:23 items new snapshot, 233446 lots, 1.00 h since the last one, 8691 pieces sold, 549 taken down
+17.12 00:07:29 wrote data/Data.lua 52598 items
+17.12 01:08:07 comm new snapshot, 144419 lots, 1.00 h since the last one, 300558 pieces sold, 61080 taken down
+17.12 01:08:09 items new snapshot, 219948 lots, 1.00 h since the last one, 7870 pieces sold, 398 taken down
+17.12 01:08:14 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+17.12 01:08:16 wrote data/Data.lua 52548 items
+17.12 02:08:59 comm new snapshot, 133763 lots, 1.00 h since the last one, 299540 pieces sold, 38842 taken down
+17.12 02:09:01 items new snapshot, 207108 lots, 1.00 h since the last one, 5428 pieces sold, 435 taken down
+17.12 02:09:06 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 02:09:08 wrote data/Data.lua 52427 items
+17.12 03:09:46 comm new snapshot, 123512 lots, 1.00 h since the last one, 189592 pieces sold, 40858 taken down
+17.12 03:09:48 items new snapshot, 189361 lots, 1.00 h since the last one, 5379 pieces sold, 258 taken down
+17.12 03:09:52 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 03:09:54 wrote data/Data.lua 52291 items
+17.12 04:10:40 comm new snapshot, 113760 lots, 1.00 h since the last one, 153513 pieces sold, 13673 taken down
+17.12 04:10:42 items new snapshot, 171623 lots, 1.00 h since the last one, 4943 pieces sold, 169 taken down
+17.12 04:10:48 wrote data/Data.lua 52126 items
+17.12 05:11:21 comm new snapshot, 101250 lots, 1.00 h since the last one, 181178 pieces sold, 18725 taken down
+17.12 05:11:23 items new snapshot, 155625 lots, 1.00 h since the last one, 3646 pieces sold, 152 taken down
+17.12 05:11:29 wrote data/Data.lua 51974 items
+17.12 06:12:01 comm new snapshot, 90427 lots, 1.00 h since the last one, 110814 pieces sold, 9888 taken down
+17.12 06:12:03 items new snapshot, 143492 lots, 1.00 h since the last one, 3381 pieces sold, 145 taken down
+17.12 06:12:07 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+17.12 06:12:09 wrote data/Data.lua 51807 items
+17.12 07:02:38 comm new snapshot, 81670 lots, 1.00 h since the last one, 159364 pieces sold, 13171 taken down
+17.12 07:02:39 items new snapshot, 130166 lots, 1.00 h since the last one, 4799 pieces sold, 155 taken down
+17.12 07:02:45 wrote data/Data.lua 51663 items
+17.12 08:03:17 comm new snapshot, 80209 lots, 1.00 h since the last one, 216241 pieces sold, 49060 taken down
+17.12 08:03:18 items new snapshot, 125101 lots, 1.00 h since the last one, 4777 pieces sold, 334 taken down
+17.12 08:03:22 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+17.12 08:03:25 wrote data/Data.lua 51628 items
+17.12 09:03:56 comm new snapshot, 83781 lots, 1.00 h since the last one, 271743 pieces sold, 16218 taken down
+17.12 09:03:58 items new snapshot, 129240 lots, 1.00 h since the last one, 5691 pieces sold, 263 taken down
+17.12 09:04:02 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 09:04:05 wrote data/Data.lua 51692 items
+17.12 10:04:56 comm new snapshot, 90701 lots, 1.00 h since the last one, 205576 pieces sold, 28233 taken down
+17.12 10:04:57 items new snapshot, 133556 lots, 1.00 h since the last one, 7799 pieces sold, 402 taken down
+17.12 10:05:00 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 10:05:02 wrote data/Data.lua 51781 items
+17.12 11:05:39 comm new snapshot, 99352 lots, 1.00 h since the last one, 230738 pieces sold, 41782 taken down
+17.12 11:05:40 items new snapshot, 142291 lots, 1.00 h since the last one, 6755 pieces sold, 349 taken down
+17.12 11:05:44 wrote data/Data.lua 51897 items
+17.12 12:06:18 comm new snapshot, 103438 lots, 1.00 h since the last one, 272847 pieces sold, 43678 taken down
+17.12 12:06:20 items new snapshot, 152175 lots, 1.00 h since the last one, 6311 pieces sold, 463 taken down
+17.12 12:06:24 wrote data/Data.lua 52030 items
+17.12 13:06:59 comm new snapshot, 108468 lots, 1.00 h since the last one, 240041 pieces sold, 67773 taken down
+17.12 13:07:01 items new snapshot, 160083 lots, 1.00 h since the last one, 6925 pieces sold, 442 taken down
+17.12 13:07:04 wrote data/Data.lua 52158 items
+17.12 14:07:40 comm new snapshot, 114236 lots, 1.00 h since the last one, 285126 pieces sold, 38346 taken down
+17.12 14:07:42 items new snapshot, 168954 lots, 1.00 h since the last one, 7280 pieces sold, 652 taken down
+17.12 14:07:45 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 14:07:47 wrote data/Data.lua 52292 items
+17.12 15:08:35 comm new snapshot, 118844 lots, 1.00 h since the last one, 200315 pieces sold, 43187 taken down
+17.12 15:08:37 items new snapshot, 178189 lots, 1.00 h since the last one, 7835 pieces sold, 1066 taken down
+17.12 15:08:41 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+17.12 15:08:44 wrote data/Data.lua 52426 items
+17.12 16:09:19 comm new snapshot, 126029 lots, 1.00 h since the last one, 368937 pieces sold, 67524 taken down
+17.12 16:09:21 items new snapshot, 182479 lots, 1.00 h since the last one, 9500 pieces sold, 684 taken down
+17.12 16:09:25 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 16:09:27 wrote data/Data.lua 52503 items
+17.12 17:10:01 comm new snapshot, 123214 lots, 1.00 h since the last one, 319304 pieces sold, 48637 taken down
+17.12 17:10:03 items new snapshot, 189203 lots, 1.00 h since the last one, 9362 pieces sold, 798 taken down
+17.12 17:10:07 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 17:10:09 wrote data/Data.lua 52605 items
+17.12 18:10:47 comm new snapshot, 124123 lots, 1.00 h since the last one, 348414 pieces sold, 64595 taken down
+17.12 18:10:49 items new snapshot, 196212 lots, 1.00 h since the last one, 9570 pieces sold, 819 taken down
+17.12 18:10:55 wrote data/Data.lua 52717 items
+17.12 19:11:29 comm new snapshot, 130735 lots, 1.00 h since the last one, 330344 pieces sold, 81323 taken down
+17.12 19:11:31 items new snapshot, 204383 lots, 1.00 h since the last one, 8737 pieces sold, 793 taken down
+17.12 19:11:36 names: 2 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+17.12 19:11:38 wrote data/Data.lua 52837 items
+17.12 20:12:11 comm new snapshot, 138169 lots, 1.00 h since the last one, 302189 pieces sold, 99728 taken down
+17.12 20:12:14 items new snapshot, 208194 lots, 1.00 h since the last one, 11039 pieces sold, 585 taken down
+17.12 20:14:01 names: 0 learned, 664 unknown to Blizzard, 0 failed, 0 left for later
+17.12 20:14:04 wrote data/Data.lua 52930 items
+17.12 20:38:31 names: 0 learned, 1599 unknown to Blizzard, 1 failed, 557 left for later
+17.12 20:38:32 wrote data/Data.lua 52930 items
+17.12 20:50:29 names: 0 learned, 796 unknown to Blizzard, 0 failed, 0 left for later
+17.12 20:50:30 wrote data/Data.lua 52930 items
+17.12 21:10:45 comm new snapshot, 148806 lots, 1.00 h since the last one, 294286 pieces sold, 114260 taken down
+17.12 21:10:47 items new snapshot, 216833 lots, 1.00 h since the last one, 9867 pieces sold, 986 taken down
+17.12 21:10:52 names: 0 learned, 17 unknown to Blizzard, 1 failed, 1 left for later
+17.12 21:10:54 wrote data/Data.lua 53043 items
+17.12 21:21:08 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+17.12 21:21:09 wrote data/Data.lua 53043 items
+17.12 21:51:30 names: 0 learned, 10 unknown to Blizzard, 0 failed, 0 left for later
+17.12 21:51:31 wrote data/Data.lua 53043 items
+17.12 22:11:45 comm new snapshot, 158260 lots, 1.00 h since the last one, 353896 pieces sold, 90102 taken down
+17.12 22:11:47 items new snapshot, 223767 lots, 1.00 h since the last one, 10315 pieces sold, 1324 taken down
+17.12 22:11:50 names: 2 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+17.12 22:11:52 wrote data/Data.lua 53154 items
+17.12 22:42:15 names: 0 learned, 20 unknown to Blizzard, 0 failed, 0 left for later
+17.12 22:42:16 wrote data/Data.lua 53154 items
+17.12 23:12:34 comm new snapshot, 160431 lots, 1.00 h since the last one, 353134 pieces sold, 85216 taken down
+17.12 23:12:36 items new snapshot, 227506 lots, 1.00 h since the last one, 10568 pieces sold, 739 taken down
+17.12 23:12:40 names: 0 learned, 5 unknown to Blizzard, 0 failed, 0 left for later
+17.12 23:12:41 wrote data/Data.lua 53243 items
+17.12 23:43:03 names: 0 learned, 7 unknown to Blizzard, 0 failed, 0 left for later
+17.12 23:43:04 wrote data/Data.lua 53243 items
+18.12 00:03:18 comm new snapshot, 155714 lots, 1.00 h since the last one, 372429 pieces sold, 58346 taken down
+18.12 00:03:20 items new snapshot, 222816 lots, 1.00 h since the last one, 10119 pieces sold, 599 taken down
+18.12 00:03:23 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 00:03:25 wrote data/Data.lua 51535 items
+18.12 00:43:51 names: 0 learned, 6 unknown to Blizzard, 0 failed, 0 left for later
+18.12 00:43:52 wrote data/Data.lua 51535 items
+18.12 01:04:06 comm new snapshot, 151294 lots, 1.00 h since the last one, 359576 pieces sold, 46602 taken down
+18.12 01:04:08 items new snapshot, 211528 lots, 1.00 h since the last one, 7556 pieces sold, 643 taken down
+18.12 01:04:11 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 01:04:13 wrote data/Data.lua 51482 items
+18.12 01:44:38 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 01:44:39 wrote data/Data.lua 51482 items
+18.12 02:04:54 comm new snapshot, 144886 lots, 1.00 h since the last one, 221565 pieces sold, 51804 taken down
+18.12 02:04:56 items new snapshot, 194603 lots, 1.00 h since the last one, 6989 pieces sold, 413 taken down
+18.12 02:04:59 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 02:05:01 wrote data/Data.lua 51363 items
+18.12 03:05:57 comm new snapshot, 132186 lots, 1.00 h since the last one, 240477 pieces sold, 68526 taken down
+18.12 03:05:58 items new snapshot, 178998 lots, 1.00 h since the last one, 5075 pieces sold, 226 taken down
+18.12 03:06:02 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+18.12 03:06:05 wrote data/Data.lua 51243 items
+18.12 03:46:33 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 03:46:34 wrote data/Data.lua 51243 items
+18.12 04:06:51 comm new snapshot, 119160 lots, 1.00 h since the last one, 179827 pieces sold, 37545 taken down
+18.12 04:06:53 items new snapshot, 163690 lots, 1.00 h since the last one, 4279 pieces sold, 105 taken down
+18.12 04:06:57 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 04:06:59 wrote data/Data.lua 51099 items
+18.12 05:07:35 comm new snapshot, 104818 lots, 1.00 h since the last one, 150130 pieces sold, 24374 taken down
+18.12 05:07:36 items new snapshot, 149188 lots, 1.00 h since the last one, 3204 pieces sold, 97 taken down
+18.12 05:07:40 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 05:07:42 wrote data/Data.lua 50944 items
+18.12 06:08:17 comm new snapshot, 95002 lots, 1.00 h since the last one, 164246 pieces sold, 16060 taken down
+18.12 06:08:18 items new snapshot, 136002 lots, 1.00 h since the last one, 2890 pieces sold, 92 taken down
+18.12 06:08:22 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+18.12 06:08:24 wrote data/Data.lua 50796 items
+18.12 07:09:04 comm new snapshot, 87858 lots, 1.00 h since the last one, 249394 pieces sold, 27415 taken down
+18.12 07:09:06 items new snapshot, 126192 lots, 1.00 h since the last one, 4314 pieces sold, 158 taken down
+18.12 07:09:10 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 07:09:12 wrote data/Data.lua 50714 items
+18.12 08:10:00 comm new snapshot, 86607 lots, 1.00 h since the last one, 155627 pieces sold, 24360 taken down
+18.12 08:10:01 items new snapshot, 124695 lots, 1.00 h since the last one, 5595 pieces sold, 289 taken down
+18.12 08:10:08 wrote data/Data.lua 50701 items
+18.12 09:10:40 comm new snapshot, 89722 lots, 1.00 h since the last one, 192573 pieces sold, 27326 taken down
+18.12 09:10:41 items new snapshot, 127076 lots, 1.00 h since the last one, 6753 pieces sold, 353 taken down
+18.12 09:10:45 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+18.12 09:10:48 wrote data/Data.lua 50751 items
+18.12 09:51:12 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 09:51:13 wrote data/Data.lua 50751 items
+18.12 10:11:27 comm new snapshot, 100462 lots, 1.00 h since the last one, 200666 pieces sold, 34159 taken down
+18.12 10:11:29 items new snapshot, 132660 lots, 1.00 h since the last one, 7338 pieces sold, 294 taken down
+18.12 10:11:33 names: 0 learned, 5 unknown to Blizzard, 0 failed, 0 left for later
+18.12 10:11:36 wrote data/Data.lua 50849 items
+18.12 10:52:06 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 10:52:08 wrote data/Data.lua 50849 items
+18.12 11:12:24 comm new snapshot, 106733 lots, 1.00 h since the last one, 209089 pieces sold, 53544 taken down
+18.12 11:12:26 items new snapshot, 141719 lots, 1.00 h since the last one, 6374 pieces sold, 478 taken down
+18.12 11:12:30 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 11:12:33 wrote data/Data.lua 50935 items
+18.12 12:03:01 comm new snapshot, 114359 lots, 1.00 h since the last one, 268744 pieces sold, 56313 taken down
+18.12 12:03:02 items new snapshot, 151385 lots, 1.00 h since the last one, 7260 pieces sold, 523 taken down
+18.12 12:03:07 names: 0 learned, 6 unknown to Blizzard, 0 failed, 0 left for later
+18.12 12:03:10 wrote data/Data.lua 51063 items
+18.12 13:03:41 comm new snapshot, 120028 lots, 1.00 h since the last one, 315945 pieces sold, 54059 taken down
+18.12 13:03:42 items new snapshot, 160464 lots, 1.00 h since the last one, 7183 pieces sold, 685 taken down
+18.12 13:03:50 wrote data/Data.lua 51181 items
+18.12 13:44:27 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 13:44:28 wrote data/Data.lua 51181 items
+18.12 14:04:44 comm new snapshot, 128471 lots, 1.00 h since the last one, 334774 pieces sold, 48698 taken down
+18.12 14:04:45 items new snapshot, 168485 lots, 1.00 h since the last one, 8941 pieces sold, 884 taken down
+18.12 14:04:48 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 14:04:50 wrote data/Data.lua 51290 items
+18.12 14:45:17 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 14:45:18 wrote data/Data.lua 51290 items
+18.12 15:05:32 comm new snapshot, 136226 lots, 1.00 h since the last one, 311251 pieces sold, 55828 taken down
+18.12 15:05:34 items new snapshot, 178590 lots, 1.00 h since the last one, 8327 pieces sold, 632 taken down
+18.12 15:05:37 names: 1 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 15:05:39 wrote data/Data.lua 51375 items
+18.12 15:46:04 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 15:46:05 wrote data/Data.lua 51375 items
+18.12 16:06:20 comm new snapshot, 139399 lots, 1.00 h since the last one, 326197 pieces sold, 51522 taken down
+18.12 16:06:21 items new snapshot, 185555 lots, 1.00 h since the last one, 8181 pieces sold, 840 taken down
+18.12 16:06:24 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 16:06:27 wrote data/Data.lua 51439 items
+18.12 16:46:52 names: 0 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+18.12 16:46:53 wrote data/Data.lua 51439 items
+18.12 17:07:08 comm new snapshot, 143352 lots, 1.00 h since the last one, 364663 pieces sold, 82451 taken down
+18.12 17:07:10 items new snapshot, 188958 lots, 1.00 h since the last one, 8327 pieces sold, 1068 taken down
+18.12 17:07:13 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 17:07:15 wrote data/Data.lua 51523 items
+18.12 17:47:42 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 17:47:43 wrote data/Data.lua 51523 items
+18.12 18:07:59 comm new snapshot, 140581 lots, 1.00 h since the last one, 350986 pieces sold, 101222 taken down
+18.12 18:08:00 items new snapshot, 194025 lots, 1.00 h since the last one, 8374 pieces sold, 769 taken down
+18.12 18:08:03 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+18.12 18:08:06 wrote data/Data.lua 51571 items
+18.12 18:48:45 FAILED Traceback (most recent call last): |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 534, in <module> |     main() |     ~~~~^^ |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 279, in main |     data, made = fetch(address, token, before.get("made")) |                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 106, in fetch |     with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=180) as answer: |          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen |     return opener.open(url, data, timeout) |            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 493, in open |     response = meth(req, response) |   File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response |     response = self.parent.error( |         'http', request, response, code, msg, hdrs) |   File "/usr/lib/python3.14/urllib/request.py", line 531, in error |     return self._call_chain(*args) |            ~~~~~~~~~~~~~~~~^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain |     result = func(*args) |   File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default |     raise HTTPError(req.full_url, code, msg, hdrs, fp) | urllib.error.HTTPError: HTTP Error 500: Internal Server Error | 
+18.12 18:58:57 names: 0 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+18.12 18:58:58 wrote data/Data.lua 51571 items
+18.12 19:09:24 comm new snapshot, 144249 lots, 1.00 h since the last one, 463441 pieces sold, 93588 taken down
+18.12 19:09:26 items new snapshot, 202409 lots, 1.00 h since the last one, 8799 pieces sold, 800 taken down
+18.12 19:09:30 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+18.12 19:09:32 wrote data/Data.lua 51662 items
+18.12 20:10:05 comm new snapshot, 151188 lots, 1.00 h since the last one, 401246 pieces sold, 59326 taken down
+18.12 20:10:07 items new snapshot, 204794 lots, 1.00 h since the last one, 10283 pieces sold, 928 taken down
+18.12 20:10:10 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+18.12 20:10:12 wrote data/Data.lua 51727 items
+18.12 20:40:34 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 20:40:35 wrote data/Data.lua 51727 items
+18.12 21:10:55 comm new snapshot, 157366 lots, 1.00 h since the last one, 356437 pieces sold, 77528 taken down
+18.12 21:10:58 items new snapshot, 208878 lots, 1.00 h since the last one, 10663 pieces sold, 696 taken down
+18.12 21:11:01 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 21:11:03 wrote data/Data.lua 51792 items
+18.12 23:11:59 comm new snapshot, 175398 lots, 1.99 h since the last one, 361567 pieces sold, 43107 taken down
+18.12 23:12:01 items new snapshot, 211367 lots, 1.99 h since the last one, 12922 pieces sold, 1162 taken down
+18.12 23:12:05 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+18.12 23:12:07 wrote data/Data.lua 51924 items
+18.12 23:42:29 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+18.12 23:42:30 wrote data/Data.lua 51924 items
+19.12 00:02:47 items new snapshot, 212221 lots, 1.00 h since the last one, 9559 pieces sold, 673 taken down
+19.12 00:02:51 names: 2 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+19.12 00:02:53 wrote data/Data.lua 51274 items
+19.12 00:13:08 comm new snapshot, 173159 lots, 1.00 h since the last one, 302406 pieces sold, 35377 taken down
+19.12 00:13:14 wrote data/Data.lua 51274 items
+19.12 01:03:58 comm new snapshot, 165917 lots, 1.00 h since the last one, 340283 pieces sold, 50304 taken down
+19.12 01:04:00 items new snapshot, 206924 lots, 1.00 h since the last one, 9527 pieces sold, 593 taken down
+19.12 01:04:05 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 01:04:08 wrote data/Data.lua 51258 items
+19.12 02:04:46 comm new snapshot, 154637 lots, 1.00 h since the last one, 223437 pieces sold, 67131 taken down
+19.12 02:04:48 items new snapshot, 198426 lots, 1.00 h since the last one, 6922 pieces sold, 355 taken down
+19.12 02:04:56 wrote data/Data.lua 51211 items
+19.12 03:05:35 comm new snapshot, 139297 lots, 1.00 h since the last one, 256395 pieces sold, 70439 taken down
+19.12 03:05:37 items new snapshot, 185036 lots, 1.00 h since the last one, 5202 pieces sold, 305 taken down
+19.12 03:05:44 wrote data/Data.lua 51137 items
+19.12 04:06:23 comm new snapshot, 123682 lots, 1.00 h since the last one, 240992 pieces sold, 51176 taken down
+19.12 04:06:25 items new snapshot, 170995 lots, 1.00 h since the last one, 4174 pieces sold, 241 taken down
+19.12 04:06:34 wrote data/Data.lua 50982 items
+19.12 04:47:03 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 04:47:04 wrote data/Data.lua 50982 items
+19.12 05:07:23 comm new snapshot, 110893 lots, 1.00 h since the last one, 163254 pieces sold, 16809 taken down
+19.12 05:07:25 items new snapshot, 156086 lots, 1.00 h since the last one, 4178 pieces sold, 136 taken down
+19.12 05:07:29 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 05:07:32 wrote data/Data.lua 50885 items
+19.12 06:08:09 comm new snapshot, 99041 lots, 1.00 h since the last one, 155343 pieces sold, 14593 taken down
+19.12 06:08:11 items new snapshot, 144018 lots, 1.00 h since the last one, 4309 pieces sold, 135 taken down
+19.12 06:08:15 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 06:08:17 wrote data/Data.lua 50803 items
+19.12 07:09:05 comm new snapshot, 91808 lots, 1.00 h since the last one, 199141 pieces sold, 16087 taken down
+19.12 07:09:07 items new snapshot, 134388 lots, 1.00 h since the last one, 4567 pieces sold, 135 taken down
+19.12 07:09:13 wrote data/Data.lua 50715 items
+19.12 08:09:46 comm new snapshot, 90909 lots, 1.00 h since the last one, 198431 pieces sold, 28087 taken down
+19.12 08:09:48 items new snapshot, 128814 lots, 1.00 h since the last one, 5316 pieces sold, 180 taken down
+19.12 08:09:54 wrote data/Data.lua 50652 items
+19.12 09:10:35 comm new snapshot, 93760 lots, 1.00 h since the last one, 227420 pieces sold, 38295 taken down
+19.12 09:10:37 items new snapshot, 130511 lots, 1.00 h since the last one, 6409 pieces sold, 276 taken down
+19.12 09:10:43 wrote data/Data.lua 50639 items
+19.12 10:11:15 comm new snapshot, 101169 lots, 1.00 h since the last one, 201960 pieces sold, 50877 taken down
+19.12 10:11:17 items new snapshot, 138035 lots, 1.00 h since the last one, 7614 pieces sold, 674 taken down
+19.12 10:11:22 names: 5 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+19.12 10:11:24 wrote data/Data.lua 50768 items
+19.12 11:11:58 comm new snapshot, 110120 lots, 1.00 h since the last one, 260060 pieces sold, 42812 taken down
+19.12 11:12:00 items new snapshot, 149229 lots, 1.00 h since the last one, 8480 pieces sold, 481 taken down
+19.12 11:12:04 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+19.12 11:12:06 wrote data/Data.lua 50944 items
+19.12 12:02:49 comm new snapshot, 115815 lots, 1.00 h since the last one, 284940 pieces sold, 52637 taken down
+19.12 12:02:50 items new snapshot, 158916 lots, 1.00 h since the last one, 9826 pieces sold, 642 taken down
+19.12 12:02:58 wrote data/Data.lua 51129 items
+19.12 13:03:31 comm new snapshot, 123305 lots, 1.00 h since the last one, 314844 pieces sold, 82667 taken down
+19.12 13:03:33 items new snapshot, 169848 lots, 1.00 h since the last one, 9018 pieces sold, 679 taken down
+19.12 13:03:41 wrote data/Data.lua 51280 items
+19.12 13:44:08 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+19.12 13:44:09 wrote data/Data.lua 51280 items
+19.12 14:04:26 comm new snapshot, 133097 lots, 1.00 h since the last one, 318254 pieces sold, 83212 taken down
+19.12 14:04:28 items new snapshot, 180856 lots, 1.00 h since the last one, 9103 pieces sold, 840 taken down
+19.12 14:04:34 names: 1 learned, 5 unknown to Blizzard, 0 failed, 0 left for later
+19.12 14:04:37 wrote data/Data.lua 51399 items
+19.12 15:05:11 comm new snapshot, 134830 lots, 1.00 h since the last one, 418222 pieces sold, 50032 taken down
+19.12 15:05:12 items new snapshot, 188238 lots, 1.00 h since the last one, 9764 pieces sold, 815 taken down
+19.12 15:05:18 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+19.12 15:05:21 wrote data/Data.lua 51517 items
+19.12 16:05:55 comm new snapshot, 139098 lots, 1.00 h since the last one, 343713 pieces sold, 92284 taken down
+19.12 16:05:56 items new snapshot, 194115 lots, 1.00 h since the last one, 11367 pieces sold, 837 taken down
+19.12 16:06:02 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+19.12 16:06:05 wrote data/Data.lua 51592 items
+19.12 17:06:40 comm new snapshot, 140580 lots, 1.00 h since the last one, 575505 pieces sold, 54627 taken down
+19.12 17:06:41 items new snapshot, 199248 lots, 1.00 h since the last one, 9796 pieces sold, 822 taken down
+19.12 17:06:47 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 17:06:50 wrote data/Data.lua 51665 items
+19.12 18:07:36 comm new snapshot, 144166 lots, 1.00 h since the last one, 382288 pieces sold, 73084 taken down
+19.12 18:07:38 items new snapshot, 203883 lots, 1.00 h since the last one, 8606 pieces sold, 718 taken down
+19.12 18:07:42 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 18:07:45 wrote data/Data.lua 51706 items
+19.12 18:48:12 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 18:48:13 wrote data/Data.lua 51706 items
+19.12 19:08:28 comm new snapshot, 147742 lots, 1.00 h since the last one, 250136 pieces sold, 121677 taken down
+19.12 19:08:29 items new snapshot, 203558 lots, 1.00 h since the last one, 10248 pieces sold, 848 taken down
+19.12 19:08:34 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+19.12 19:08:37 wrote data/Data.lua 51749 items
+19.12 20:09:11 comm new snapshot, 148911 lots, 1.00 h since the last one, 344271 pieces sold, 103504 taken down
+19.12 20:09:12 items new snapshot, 206493 lots, 1.00 h since the last one, 9995 pieces sold, 848 taken down
+19.12 20:09:17 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+19.12 20:09:20 wrote data/Data.lua 51794 items
+19.12 21:09:53 comm new snapshot, 152604 lots, 1.00 h since the last one, 344692 pieces sold, 147490 taken down
+19.12 21:09:55 items new snapshot, 210742 lots, 1.00 h since the last one, 9395 pieces sold, 688 taken down
+19.12 21:09:59 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+19.12 21:10:02 wrote data/Data.lua 51872 items
+19.12 22:10:35 comm new snapshot, 156412 lots, 1.00 h since the last one, 325816 pieces sold, 67911 taken down
+19.12 22:10:37 items new snapshot, 217922 lots, 1.00 h since the last one, 9694 pieces sold, 837 taken down
+19.12 22:10:41 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+19.12 22:10:44 wrote data/Data.lua 51947 items
+19.12 23:11:41 comm new snapshot, 158517 lots, 1.00 h since the last one, 426544 pieces sold, 66563 taken down
+19.12 23:11:43 items new snapshot, 224044 lots, 1.00 h since the last one, 9921 pieces sold, 773 taken down
+19.12 23:11:48 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+19.12 23:11:51 wrote data/Data.lua 52046 items
+20.12 00:12:26 comm new snapshot, 152330 lots, 1.00 h since the last one, 344434 pieces sold, 103271 taken down
+20.12 00:12:28 items new snapshot, 221823 lots, 1.00 h since the last one, 10711 pieces sold, 842 taken down
+20.12 00:12:34 wrote data/Data.lua 51266 items
+20.12 01:03:04 comm new snapshot, 146383 lots, 1.00 h since the last one, 448777 pieces sold, 43056 taken down
+20.12 01:03:06 items new snapshot, 217726 lots, 1.00 h since the last one, 8529 pieces sold, 759 taken down
+20.12 01:03:11 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+20.12 01:03:13 wrote data/Data.lua 51265 items
+20.12 02:03:47 comm new snapshot, 137981 lots, 1.00 h since the last one, 321777 pieces sold, 59875 taken down
+20.12 02:03:49 items new snapshot, 206903 lots, 1.00 h since the last one, 8035 pieces sold, 465 taken down
+20.12 02:03:54 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 02:03:56 wrote data/Data.lua 51236 items
+20.12 03:04:36 comm new snapshot, 126476 lots, 1.00 h since the last one, 267329 pieces sold, 57985 taken down
+20.12 03:04:38 items new snapshot, 193718 lots, 1.00 h since the last one, 6963 pieces sold, 297 taken down
+20.12 03:04:43 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 03:04:45 wrote data/Data.lua 51162 items
+20.12 04:05:19 comm new snapshot, 113202 lots, 1.00 h since the last one, 239379 pieces sold, 21750 taken down
+20.12 04:05:21 items new snapshot, 178799 lots, 1.00 h since the last one, 5208 pieces sold, 191 taken down
+20.12 04:05:27 wrote data/Data.lua 51005 items
+20.12 05:06:10 comm new snapshot, 102761 lots, 1.00 h since the last one, 156278 pieces sold, 15317 taken down
+20.12 05:06:11 items new snapshot, 163847 lots, 1.00 h since the last one, 3841 pieces sold, 219 taken down
+20.12 05:06:16 wrote data/Data.lua 50846 items
+20.12 06:06:45 comm new snapshot, 93759 lots, 1.00 h since the last one, 212960 pieces sold, 16454 taken down
+20.12 06:06:47 items new snapshot, 149693 lots, 1.00 h since the last one, 4274 pieces sold, 116 taken down
+20.12 06:06:49 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 06:06:52 wrote data/Data.lua 50724 items
+20.12 07:07:27 comm new snapshot, 88646 lots, 1.00 h since the last one, 169376 pieces sold, 10194 taken down
+20.12 07:07:28 items new snapshot, 137145 lots, 1.00 h since the last one, 5372 pieces sold, 165 taken down
+20.12 07:07:31 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 07:07:33 wrote data/Data.lua 50620 items
+20.12 08:08:01 comm new snapshot, 86746 lots, 1.00 h since the last one, 182428 pieces sold, 31111 taken down
+20.12 08:08:02 items new snapshot, 132379 lots, 1.00 h since the last one, 5013 pieces sold, 228 taken down
+20.12 08:08:04 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 08:08:07 wrote data/Data.lua 50557 items
+20.12 09:08:34 comm new snapshot, 88199 lots, 1.00 h since the last one, 225960 pieces sold, 16499 taken down
+20.12 09:08:36 items new snapshot, 135044 lots, 1.00 h since the last one, 6754 pieces sold, 309 taken down
+20.12 09:08:40 wrote data/Data.lua 50580 items
+20.12 10:09:32 comm new snapshot, 98929 lots, 1.00 h since the last one, 240775 pieces sold, 25306 taken down
+20.12 10:09:34 items new snapshot, 147440 lots, 1.00 h since the last one, 6839 pieces sold, 502 taken down
+20.12 10:09:38 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+20.12 10:09:40 wrote data/Data.lua 50736 items
+20.12 11:10:14 comm new snapshot, 109855 lots, 1.00 h since the last one, 263119 pieces sold, 51220 taken down
+20.12 11:10:15 items new snapshot, 155179 lots, 1.00 h since the last one, 11217 pieces sold, 561 taken down
+20.12 11:10:21 wrote data/Data.lua 50890 items
+20.12 12:10:54 comm new snapshot, 117480 lots, 1.00 h since the last one, 304471 pieces sold, 50862 taken down
+20.12 12:10:56 items new snapshot, 167371 lots, 1.00 h since the last one, 10232 pieces sold, 924 taken down
+20.12 12:11:02 wrote data/Data.lua 51074 items
+20.12 13:11:35 comm new snapshot, 126264 lots, 1.00 h since the last one, 285353 pieces sold, 55549 taken down
+20.12 13:11:38 items new snapshot, 182388 lots, 1.00 h since the last one, 9510 pieces sold, 990 taken down
+20.12 13:11:42 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 13:11:44 wrote data/Data.lua 51218 items
+20.12 14:12:18 comm new snapshot, 136640 lots, 1.00 h since the last one, 317751 pieces sold, 62778 taken down
+20.12 14:12:20 items new snapshot, 191753 lots, 1.00 h since the last one, 10099 pieces sold, 842 taken down
+20.12 14:12:26 wrote data/Data.lua 51369 items
+20.12 15:02:55 comm new snapshot, 137788 lots, 1.00 h since the last one, 488490 pieces sold, 57568 taken down
+20.12 15:02:58 items new snapshot, 200880 lots, 1.00 h since the last one, 10246 pieces sold, 1121 taken down
+20.12 15:03:02 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 15:03:05 wrote data/Data.lua 51505 items
+20.12 16:03:50 comm new snapshot, 140791 lots, 1.00 h since the last one, 376649 pieces sold, 46784 taken down
+20.12 16:03:52 items new snapshot, 209222 lots, 1.00 h since the last one, 10240 pieces sold, 826 taken down
+20.12 16:03:57 wrote data/Data.lua 51609 items
+20.12 17:04:30 comm new snapshot, 145367 lots, 1.00 h since the last one, 421972 pieces sold, 71562 taken down
+20.12 17:04:31 items new snapshot, 209678 lots, 1.00 h since the last one, 12718 pieces sold, 948 taken down
+20.12 17:04:37 wrote data/Data.lua 51671 items
+20.12 18:05:09 comm new snapshot, 145579 lots, 1.00 h since the last one, 416125 pieces sold, 85963 taken down
+20.12 18:05:11 items new snapshot, 212895 lots, 1.00 h since the last one, 12407 pieces sold, 950 taken down
+20.12 18:05:16 wrote data/Data.lua 51708 items
+20.12 19:05:50 comm new snapshot, 148818 lots, 1.00 h since the last one, 420158 pieces sold, 117591 taken down
+20.12 19:05:51 items new snapshot, 214071 lots, 1.00 h since the last one, 12729 pieces sold, 763 taken down
+20.12 19:05:56 names: 2 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+20.12 19:05:58 wrote data/Data.lua 51766 items
+20.12 20:06:32 comm new snapshot, 151475 lots, 1.00 h since the last one, 356909 pieces sold, 85009 taken down
+20.12 20:06:33 items new snapshot, 216599 lots, 1.00 h since the last one, 10874 pieces sold, 775 taken down
+20.12 20:06:39 wrote data/Data.lua 51861 items
+20.12 21:07:12 comm new snapshot, 157750 lots, 1.00 h since the last one, 370215 pieces sold, 118269 taken down
+20.12 21:07:13 items new snapshot, 218379 lots, 1.00 h since the last one, 10892 pieces sold, 793 taken down
+20.12 21:07:17 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+20.12 21:07:19 wrote data/Data.lua 51899 items
+20.12 22:08:12 comm new snapshot, 166515 lots, 1.00 h since the last one, 333421 pieces sold, 93313 taken down
+20.12 22:08:14 items new snapshot, 223873 lots, 1.00 h since the last one, 10381 pieces sold, 885 taken down
+20.12 22:08:20 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+20.12 22:08:24 wrote data/Data.lua 52025 items
+20.12 23:09:06 comm new snapshot, 163926 lots, 1.00 h since the last one, 282950 pieces sold, 109487 taken down
+20.12 23:09:08 items new snapshot, 226138 lots, 1.00 h since the last one, 10594 pieces sold, 816 taken down
+20.12 23:09:18 wrote data/Data.lua 52136 items
+21.12 00:09:59 comm new snapshot, 161158 lots, 1.00 h since the last one, 356524 pieces sold, 104842 taken down
+21.12 00:10:01 items new snapshot, 223195 lots, 1.00 h since the last one, 9234 pieces sold, 642 taken down
+21.12 00:10:10 wrote data/Data.lua 51471 items
+21.12 00:20:28 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 00:20:29 wrote data/Data.lua 51471 items
+21.12 01:11:02 comm new snapshot, 153656 lots, 1.00 h since the last one, 349380 pieces sold, 82781 taken down
+21.12 01:11:05 items new snapshot, 213743 lots, 1.00 h since the last one, 9010 pieces sold, 386 taken down
+21.12 01:11:14 wrote data/Data.lua 51475 items
+21.12 02:12:01 comm new snapshot, 143106 lots, 1.00 h since the last one, 312326 pieces sold, 53808 taken down
+21.12 02:12:03 items new snapshot, 199792 lots, 1.00 h since the last one, 7249 pieces sold, 231 taken down
+21.12 02:12:13 wrote data/Data.lua 51358 items
+21.12 03:03:01 comm new snapshot, 131091 lots, 1.00 h since the last one, 383731 pieces sold, 43072 taken down
+21.12 03:03:03 items new snapshot, 184586 lots, 1.00 h since the last one, 5602 pieces sold, 222 taken down
+21.12 03:03:09 wrote data/Data.lua 51255 items
+21.12 03:13:26 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 03:13:27 wrote data/Data.lua 51255 items
+21.12 04:04:00 comm new snapshot, 117044 lots, 1.00 h since the last one, 216438 pieces sold, 32027 taken down
+21.12 04:04:02 items new snapshot, 169320 lots, 1.00 h since the last one, 4376 pieces sold, 130 taken down
+21.12 04:04:08 wrote data/Data.lua 51155 items
+21.12 05:04:54 comm new snapshot, 105172 lots, 1.00 h since the last one, 163228 pieces sold, 18552 taken down
+21.12 05:04:56 items new snapshot, 153968 lots, 1.00 h since the last one, 3945 pieces sold, 67 taken down
+21.12 05:05:01 wrote data/Data.lua 51015 items
+21.12 06:05:40 comm new snapshot, 94019 lots, 1.00 h since the last one, 162960 pieces sold, 18525 taken down
+21.12 06:05:42 items new snapshot, 138992 lots, 1.00 h since the last one, 3880 pieces sold, 149 taken down
+21.12 06:05:46 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+21.12 06:05:48 wrote data/Data.lua 50861 items
+21.12 07:06:27 comm new snapshot, 87001 lots, 1.00 h since the last one, 134518 pieces sold, 8180 taken down
+21.12 07:06:29 items new snapshot, 127878 lots, 1.00 h since the last one, 4917 pieces sold, 171 taken down
+21.12 07:06:34 wrote data/Data.lua 50736 items
+21.12 08:07:14 comm new snapshot, 84545 lots, 1.00 h since the last one, 190514 pieces sold, 13480 taken down
+21.12 08:07:15 items new snapshot, 124636 lots, 1.00 h since the last one, 4631 pieces sold, 230 taken down
+21.12 08:07:20 wrote data/Data.lua 50728 items
+21.12 09:08:29 comm new snapshot, 87666 lots, 1.00 h since the last one, 190006 pieces sold, 22151 taken down
+21.12 09:08:31 items new snapshot, 127132 lots, 1.00 h since the last one, 5532 pieces sold, 252 taken down
+21.12 09:08:37 wrote data/Data.lua 50722 items
+21.12 10:09:12 comm new snapshot, 97506 lots, 1.00 h since the last one, 233998 pieces sold, 35455 taken down
+21.12 10:09:13 items new snapshot, 132672 lots, 1.00 h since the last one, 7037 pieces sold, 784 taken down
+21.12 10:09:19 wrote data/Data.lua 50819 items
+21.12 11:09:53 comm new snapshot, 104605 lots, 1.00 h since the last one, 203551 pieces sold, 52724 taken down
+21.12 11:09:54 items new snapshot, 140954 lots, 1.00 h since the last one, 7256 pieces sold, 973 taken down
+21.12 11:09:58 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 11:10:01 wrote data/Data.lua 50940 items
+21.12 12:10:35 comm new snapshot, 109706 lots, 1.00 h since the last one, 280825 pieces sold, 87325 taken down
+21.12 12:10:37 items new snapshot, 150985 lots, 1.00 h since the last one, 7043 pieces sold, 586 taken down
+21.12 12:10:41 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+21.12 12:10:44 wrote data/Data.lua 51029 items
+21.12 13:11:26 comm new snapshot, 117923 lots, 1.00 h since the last one, 288208 pieces sold, 140822 taken down
+21.12 13:11:28 items new snapshot, 160632 lots, 1.00 h since the last one, 8121 pieces sold, 478 taken down
+21.12 13:11:34 wrote data/Data.lua 51170 items
+21.12 14:12:26 comm new snapshot, 127245 lots, 1.00 h since the last one, 299609 pieces sold, 125679 taken down
+21.12 14:12:28 items new snapshot, 169918 lots, 1.00 h since the last one, 7786 pieces sold, 596 taken down
+21.12 14:12:33 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+21.12 14:12:36 wrote data/Data.lua 51322 items
+21.12 15:03:14 comm new snapshot, 132230 lots, 1.00 h since the last one, 265228 pieces sold, 80588 taken down
+21.12 15:03:16 items new snapshot, 179898 lots, 1.00 h since the last one, 9184 pieces sold, 613 taken down
+21.12 15:03:20 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+21.12 15:03:23 wrote data/Data.lua 51422 items
+21.12 16:04:06 comm new snapshot, 133219 lots, 1.00 h since the last one, 302720 pieces sold, 76371 taken down
+21.12 16:04:08 items new snapshot, 187886 lots, 1.00 h since the last one, 7921 pieces sold, 619 taken down
+21.12 16:04:13 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+21.12 16:04:16 wrote data/Data.lua 51480 items
+21.12 17:05:00 comm new snapshot, 134677 lots, 1.00 h since the last one, 333742 pieces sold, 68302 taken down
+21.12 17:05:02 items new snapshot, 196146 lots, 1.00 h since the last one, 8061 pieces sold, 877 taken down
+21.12 17:05:09 wrote data/Data.lua 51600 items
+21.12 18:05:52 comm new snapshot, 135229 lots, 1.00 h since the last one, 424957 pieces sold, 75796 taken down
+21.12 18:05:54 items new snapshot, 202207 lots, 1.00 h since the last one, 10302 pieces sold, 889 taken down
+21.12 18:05:59 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 18:06:02 wrote data/Data.lua 51683 items
+21.12 19:06:45 comm new snapshot, 139636 lots, 1.00 h since the last one, 280979 pieces sold, 46713 taken down
+21.12 19:06:47 items new snapshot, 209296 lots, 1.00 h since the last one, 9784 pieces sold, 1213 taken down
+21.12 19:06:52 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 19:06:55 wrote data/Data.lua 51785 items
+21.12 20:07:49 comm new snapshot, 144242 lots, 1.00 h since the last one, 321390 pieces sold, 104976 taken down
+21.12 20:07:51 items new snapshot, 217508 lots, 1.00 h since the last one, 9373 pieces sold, 978 taken down
+21.12 20:07:56 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+21.12 20:07:59 wrote data/Data.lua 51896 items
+21.12 21:08:37 comm new snapshot, 152891 lots, 1.00 h since the last one, 321110 pieces sold, 106198 taken down
+21.12 21:08:38 items new snapshot, 225731 lots, 1.00 h since the last one, 9157 pieces sold, 881 taken down
+21.12 21:08:46 wrote data/Data.lua 51987 items
+21.12 22:09:23 comm new snapshot, 162108 lots, 1.00 h since the last one, 415061 pieces sold, 122589 taken down
+21.12 22:09:25 items new snapshot, 232494 lots, 1.00 h since the last one, 9802 pieces sold, 1036 taken down
+21.12 22:09:30 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+21.12 22:09:33 wrote data/Data.lua 52074 items
+21.12 23:10:10 comm new snapshot, 166528 lots, 1.00 h since the last one, 335699 pieces sold, 109221 taken down
+21.12 23:10:11 items new snapshot, 233835 lots, 1.00 h since the last one, 10669 pieces sold, 832 taken down
+21.12 23:10:17 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+21.12 23:10:20 wrote data/Data.lua 52135 items
+22.12 00:11:00 comm new snapshot, 155983 lots, 1.00 h since the last one, 429615 pieces sold, 117180 taken down
+22.12 00:11:02 items new snapshot, 229701 lots, 1.00 h since the last one, 9245 pieces sold, 782 taken down
+22.12 00:11:07 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+22.12 00:11:10 wrote data/Data.lua 51611 items
+22.12 01:12:17 comm new snapshot, 149132 lots, 1.00 h since the last one, 303832 pieces sold, 90679 taken down
+22.12 01:12:18 items new snapshot, 221203 lots, 1.00 h since the last one, 7203 pieces sold, 542 taken down
+22.12 01:12:25 wrote data/Data.lua 51521 items
+22.12 02:02:57 comm new snapshot, 138701 lots, 1.00 h since the last one, 299059 pieces sold, 64637 taken down
+22.12 02:02:59 items new snapshot, 206924 lots, 1.00 h since the last one, 6932 pieces sold, 360 taken down
+22.12 02:03:06 wrote data/Data.lua 51438 items
+22.12 03:03:50 comm new snapshot, 126941 lots, 1.00 h since the last one, 291363 pieces sold, 36200 taken down
+22.12 03:03:51 items new snapshot, 189927 lots, 1.00 h since the last one, 5579 pieces sold, 254 taken down
+22.12 03:03:58 wrote data/Data.lua 51309 items
+22.12 04:04:30 comm new snapshot, 113064 lots, 1.00 h since the last one, 190867 pieces sold, 30354 taken down
+22.12 04:04:32 items new snapshot, 172514 lots, 1.00 h since the last one, 4877 pieces sold, 107 taken down
+22.12 04:04:38 wrote data/Data.lua 51166 items
+22.12 05:05:12 comm new snapshot, 99446 lots, 1.00 h since the last one, 159263 pieces sold, 11522 taken down
+22.12 05:05:13 items new snapshot, 156485 lots, 1.00 h since the last one, 3557 pieces sold, 214 taken down
+22.12 05:05:20 wrote data/Data.lua 51014 items
+22.12 06:05:51 comm new snapshot, 84626 lots, 1.00 h since the last one, 198742 pieces sold, 23713 taken down
+22.12 06:05:52 items new snapshot, 142976 lots, 1.00 h since the last one, 3667 pieces sold, 204 taken down
+22.12 06:05:59 wrote data/Data.lua 50884 items
+22.12 07:06:58 comm new snapshot, 78437 lots, 1.00 h since the last one, 149009 pieces sold, 10906 taken down
+22.12 07:06:59 items new snapshot, 131463 lots, 1.00 h since the last one, 4091 pieces sold, 135 taken down
+22.12 07:07:07 wrote data/Data.lua 50785 items
+22.12 08:07:45 comm new snapshot, 77536 lots, 1.00 h since the last one, 185217 pieces sold, 8685 taken down
+22.12 08:07:47 items new snapshot, 128053 lots, 1.00 h since the last one, 4721 pieces sold, 259 taken down
+22.12 08:07:55 wrote data/Data.lua 50731 items
+22.12 09:08:33 comm new snapshot, 81729 lots, 1.00 h since the last one, 261517 pieces sold, 19442 taken down
+22.12 09:08:35 items new snapshot, 130306 lots, 1.00 h since the last one, 5769 pieces sold, 237 taken down
+22.12 09:08:43 wrote data/Data.lua 50779 items
+22.12 09:22:01 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+22.12 09:22:02 wrote data/Data.lua 50779 items
+22.12 10:02:36 comm new snapshot, 88832 lots, 1.00 h since the last one, 290110 pieces sold, 50441 taken down
+22.12 10:02:38 items new snapshot, 134439 lots, 1.00 h since the last one, 6663 pieces sold, 476 taken down
+22.12 10:02:43 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+22.12 10:02:47 wrote data/Data.lua 50863 items
+22.12 10:13:07 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+22.12 10:13:08 wrote data/Data.lua 50863 items
+22.12 11:03:40 comm new snapshot, 95492 lots, 1.00 h since the last one, 202112 pieces sold, 71511 taken down
+22.12 11:03:41 items new snapshot, 139584 lots, 1.00 h since the last one, 8152 pieces sold, 559 taken down
+22.12 11:03:49 wrote data/Data.lua 50985 items
+22.12 12:04:28 comm new snapshot, 105374 lots, 1.00 h since the last one, 280822 pieces sold, 85393 taken down
+22.12 12:04:29 items new snapshot, 148860 lots, 1.00 h since the last one, 7392 pieces sold, 419 taken down
+22.12 12:04:38 wrote data/Data.lua 51102 items
+22.12 13:05:44 comm new snapshot, 109190 lots, 1.00 h since the last one, 296562 pieces sold, 51067 taken down
+22.12 13:05:45 items new snapshot, 157623 lots, 1.00 h since the last one, 8980 pieces sold, 611 taken down
+22.12 13:05:53 wrote data/Data.lua 51235 items
+22.12 14:06:31 comm new snapshot, 116486 lots, 1.00 h since the last one, 240861 pieces sold, 48048 taken down
+22.12 14:06:33 items new snapshot, 166969 lots, 1.00 h since the last one, 8004 pieces sold, 880 taken down
+22.12 14:06:41 wrote data/Data.lua 51328 items
+22.12 15:07:20 comm new snapshot, 124283 lots, 1.00 h since the last one, 279974 pieces sold, 67578 taken down
+22.12 15:07:22 items new snapshot, 175434 lots, 1.00 h since the last one, 7344 pieces sold, 763 taken down
+22.12 15:07:27 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+22.12 15:07:30 wrote data/Data.lua 51410 items
+22.12 16:08:09 comm new snapshot, 126739 lots, 1.00 h since the last one, 321520 pieces sold, 63446 taken down
+22.12 16:08:10 items new snapshot, 181593 lots, 1.00 h since the last one, 8112 pieces sold, 1051 taken down
+22.12 16:08:16 names: 2 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+22.12 16:08:19 wrote data/Data.lua 51529 items
+22.12 17:08:59 comm new snapshot, 127418 lots, 1.00 h since the last one, 410886 pieces sold, 84482 taken down
+22.12 17:09:01 items new snapshot, 185898 lots, 1.00 h since the last one, 9503 pieces sold, 788 taken down
+22.12 17:09:06 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+22.12 17:09:09 wrote data/Data.lua 51628 items
+22.12 18:10:19 comm new snapshot, 128005 lots, 1.00 h since the last one, 492354 pieces sold, 55513 taken down
+22.12 18:10:21 items new snapshot, 189171 lots, 1.00 h since the last one, 9775 pieces sold, 702 taken down
+22.12 18:10:26 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+22.12 18:10:29 wrote data/Data.lua 51688 items
+22.12 19:01:02 FAILED Traceback (most recent call last): |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 534, in <module> |     main() |     ~~~~^^ |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 274, in main |     token = get_token(key["client_id"], key["client_secret"]) |   File "/home/runner/work/flipbuy-data/flipbuy-data/collector.py", line 95, in get_token |     with urllib.request.urlopen(request, timeout=30) as answer: |          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen |     return opener.open(url, data, timeout) |            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 493, in open |     response = meth(req, response) |   File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response |     response = self.parent.error( |         'http', request, response, code, msg, hdrs) |   File "/usr/lib/python3.14/urllib/request.py", line 531, in error |     return self._call_chain(*args) |            ~~~~~~~~~~~~~~~~^^^^^^^ |   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain |     result = func(*args) |   File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default |     raise HTTPError(req.full_url, code, msg, hdrs, fp) | urllib.error.HTTPError: HTTP Error 502: Bad Gateway | 
+22.12 19:11:17 comm new snapshot, 135182 lots, 1.00 h since the last one, 364957 pieces sold, 58905 taken down
+22.12 19:11:19 items new snapshot, 190479 lots, 1.00 h since the last one, 11906 pieces sold, 681 taken down
+22.12 19:11:26 wrote data/Data.lua 51730 items
+22.12 20:12:07 comm new snapshot, 141773 lots, 1.00 h since the last one, 348572 pieces sold, 55972 taken down
+22.12 20:12:09 items new snapshot, 196453 lots, 1.00 h since the last one, 9786 pieces sold, 723 taken down
+22.12 20:12:17 wrote data/Data.lua 51815 items
+22.12 21:12:57 comm new snapshot, 149572 lots, 1.00 h since the last one, 364754 pieces sold, 110433 taken down
+22.12 21:12:59 items new snapshot, 206450 lots, 1.00 h since the last one, 9196 pieces sold, 995 taken down
+22.12 21:13:04 names: 1 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+22.12 21:13:07 wrote data/Data.lua 51909 items
+22.12 22:03:41 comm new snapshot, 154281 lots, 1.00 h since the last one, 377638 pieces sold, 166453 taken down
+22.12 22:03:43 items new snapshot, 213192 lots, 1.00 h since the last one, 9839 pieces sold, 904 taken down
+22.12 22:03:49 names: 6 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+22.12 22:03:52 wrote data/Data.lua 51960 items
+22.12 23:04:29 comm new snapshot, 154727 lots, 1.00 h since the last one, 365498 pieces sold, 131615 taken down
+22.12 23:04:32 items new snapshot, 216130 lots, 1.00 h since the last one, 9526 pieces sold, 806 taken down
+22.12 23:04:39 wrote data/Data.lua 52047 items
+23.12 00:05:30 comm new snapshot, 152201 lots, 1.00 h since the last one, 358295 pieces sold, 71278 taken down
+23.12 00:05:32 items new snapshot, 213449 lots, 1.00 h since the last one, 9546 pieces sold, 564 taken down
+23.12 00:05:38 wrote data/Data.lua 51499 items
+23.12 01:06:15 comm new snapshot, 144340 lots, 1.00 h since the last one, 261695 pieces sold, 80280 taken down
+23.12 01:06:16 items new snapshot, 207027 lots, 1.00 h since the last one, 7293 pieces sold, 568 taken down
+23.12 01:06:22 wrote data/Data.lua 51446 items
+23.12 03:17:28 comm new snapshot, 123987 lots, 2.20 h since the last one, 138578 pieces sold, 4156 taken down
+23.12 03:17:29 items new snapshot, 174433 lots, 2.20 h since the last one, 1902 pieces sold, 111 taken down
+23.12 03:17:35 wrote data/Data.lua 51240 items
+23.12 04:50:41 comm new snapshot, 110891 lots, 1.00 h since the last one, 88392 pieces sold, 6343 taken down
+23.12 04:50:42 items new snapshot, 157310 lots, 1.00 h since the last one, 4084 pieces sold, 100 taken down
+23.12 04:50:53 wrote data/Data.lua 51090 items
+23.12 05:21:23 comm new snapshot, 98470 lots, 1.00 h since the last one, 180836 pieces sold, 15575 taken down
+23.12 05:21:24 items new snapshot, 142388 lots, 1.00 h since the last one, 3151 pieces sold, 81 taken down
+23.12 05:21:34 wrote data/Data.lua 50950 items
+23.12 06:22:12 comm new snapshot, 89854 lots, 1.00 h since the last one, 197547 pieces sold, 9921 taken down
+23.12 06:22:13 items new snapshot, 130898 lots, 1.00 h since the last one, 3381 pieces sold, 68 taken down
+23.12 06:22:23 wrote data/Data.lua 50818 items
+23.12 07:12:57 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 07:12:58 wrote data/Data.lua 50818 items
+23.12 07:23:16 comm new snapshot, 82012 lots, 1.00 h since the last one, 160536 pieces sold, 20650 taken down
+23.12 07:23:17 items new snapshot, 123532 lots, 1.00 h since the last one, 4291 pieces sold, 217 taken down
+23.12 07:23:27 wrote data/Data.lua 50717 items
+23.12 08:24:09 comm new snapshot, 80446 lots, 1.00 h since the last one, 198886 pieces sold, 8357 taken down
+23.12 08:24:10 items new snapshot, 121166 lots, 1.00 h since the last one, 4215 pieces sold, 203 taken down
+23.12 08:24:20 wrote data/Data.lua 50711 items
+23.12 09:14:52 comm new snapshot, 83681 lots, 1.00 h since the last one, 207159 pieces sold, 17375 taken down
+23.12 09:14:54 items new snapshot, 123633 lots, 1.00 h since the last one, 4987 pieces sold, 234 taken down
+23.12 09:15:03 wrote data/Data.lua 50792 items
+23.12 10:15:41 comm new snapshot, 93582 lots, 1.00 h since the last one, 242542 pieces sold, 38283 taken down
+23.12 10:15:42 items new snapshot, 133216 lots, 1.00 h since the last one, 5380 pieces sold, 302 taken down
+23.12 10:15:52 wrote data/Data.lua 50899 items
+23.12 11:16:40 comm new snapshot, 103978 lots, 1.00 h since the last one, 245302 pieces sold, 56728 taken down
+23.12 11:16:42 items new snapshot, 145994 lots, 1.00 h since the last one, 6443 pieces sold, 459 taken down
+23.12 11:16:49 wrote data/Data.lua 51036 items
+23.12 12:17:27 comm new snapshot, 108250 lots, 1.00 h since the last one, 291628 pieces sold, 56479 taken down
+23.12 12:17:28 items new snapshot, 156525 lots, 1.00 h since the last one, 6268 pieces sold, 470 taken down
+23.12 12:17:36 wrote data/Data.lua 51159 items
+23.12 13:18:22 comm new snapshot, 116477 lots, 1.00 h since the last one, 249972 pieces sold, 72701 taken down
+23.12 13:18:23 items new snapshot, 166303 lots, 1.00 h since the last one, 6824 pieces sold, 662 taken down
+23.12 13:18:31 wrote data/Data.lua 51250 items
+23.12 14:19:13 comm new snapshot, 123829 lots, 1.00 h since the last one, 268888 pieces sold, 61355 taken down
+23.12 14:19:15 items new snapshot, 174684 lots, 1.00 h since the last one, 7729 pieces sold, 559 taken down
+23.12 14:19:23 wrote data/Data.lua 51317 items
+23.12 15:20:03 comm new snapshot, 130466 lots, 1.00 h since the last one, 255864 pieces sold, 70637 taken down
+23.12 15:20:04 items new snapshot, 180791 lots, 1.00 h since the last one, 7473 pieces sold, 624 taken down
+23.12 15:20:09 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 15:20:13 wrote data/Data.lua 51377 items
+23.12 16:21:07 comm new snapshot, 135793 lots, 1.00 h since the last one, 327258 pieces sold, 73425 taken down
+23.12 16:21:08 items new snapshot, 184985 lots, 1.00 h since the last one, 8325 pieces sold, 956 taken down
+23.12 16:21:13 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 16:21:17 wrote data/Data.lua 51483 items
+23.12 17:21:57 comm new snapshot, 132774 lots, 1.00 h since the last one, 460255 pieces sold, 58324 taken down
+23.12 17:21:58 items new snapshot, 190215 lots, 1.00 h since the last one, 8530 pieces sold, 647 taken down
+23.12 17:22:04 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+23.12 17:22:07 wrote data/Data.lua 51528 items
+23.12 18:22:44 comm new snapshot, 131032 lots, 1.00 h since the last one, 390758 pieces sold, 184646 taken down
+23.12 18:22:45 items new snapshot, 193755 lots, 1.00 h since the last one, 7599 pieces sold, 758 taken down
+23.12 18:22:50 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 18:22:54 wrote data/Data.lua 51547 items
+23.12 19:23:30 comm new snapshot, 135019 lots, 1.00 h since the last one, 328503 pieces sold, 100485 taken down
+23.12 19:23:32 items new snapshot, 195744 lots, 1.00 h since the last one, 8619 pieces sold, 612 taken down
+23.12 19:23:37 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 19:23:40 wrote data/Data.lua 51624 items
+23.12 20:24:17 comm new snapshot, 137582 lots, 1.00 h since the last one, 335630 pieces sold, 53655 taken down
+23.12 20:24:18 items new snapshot, 197493 lots, 1.00 h since the last one, 8569 pieces sold, 935 taken down
+23.12 20:24:24 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 20:24:27 wrote data/Data.lua 51678 items
+23.12 21:15:01 comm new snapshot, 139232 lots, 1.00 h since the last one, 281131 pieces sold, 43975 taken down
+23.12 21:15:02 items new snapshot, 201419 lots, 1.00 h since the last one, 8992 pieces sold, 906 taken down
+23.12 21:15:07 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 21:15:11 wrote data/Data.lua 51742 items
+23.12 22:16:09 comm new snapshot, 140573 lots, 1.00 h since the last one, 363745 pieces sold, 75496 taken down
+23.12 22:16:11 items new snapshot, 206059 lots, 1.00 h since the last one, 8077 pieces sold, 810 taken down
+23.12 22:16:22 wrote data/Data.lua 51800 items
+23.12 23:17:06 comm new snapshot, 141905 lots, 1.00 h since the last one, 322726 pieces sold, 62591 taken down
+23.12 23:17:08 items new snapshot, 210414 lots, 1.00 h since the last one, 8495 pieces sold, 774 taken down
+23.12 23:17:15 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+23.12 23:17:20 wrote data/Data.lua 51858 items
+24.12 00:18:03 comm new snapshot, 143496 lots, 1.00 h since the last one, 305146 pieces sold, 108205 taken down
+24.12 00:18:05 items new snapshot, 208488 lots, 1.00 h since the last one, 8834 pieces sold, 745 taken down
+24.12 00:18:12 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+24.12 00:18:17 wrote data/Data.lua 51231 items
+24.12 01:08:56 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 01:08:58 wrote data/Data.lua 51231 items
+24.12 01:19:14 comm new snapshot, 139895 lots, 1.00 h since the last one, 341047 pieces sold, 69836 taken down
+24.12 01:19:16 items new snapshot, 198286 lots, 1.00 h since the last one, 9384 pieces sold, 421 taken down
+24.12 01:19:23 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+24.12 01:19:28 wrote data/Data.lua 51231 items
+24.12 02:20:11 comm new snapshot, 128015 lots, 1.00 h since the last one, 243008 pieces sold, 42337 taken down
+24.12 02:20:13 items new snapshot, 190138 lots, 1.00 h since the last one, 5592 pieces sold, 328 taken down
+24.12 02:20:24 wrote data/Data.lua 51176 items
+24.12 03:21:31 comm new snapshot, 115808 lots, 1.00 h since the last one, 230048 pieces sold, 31135 taken down
+24.12 03:21:33 items new snapshot, 177929 lots, 1.00 h since the last one, 4853 pieces sold, 129 taken down
+24.12 03:21:39 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+24.12 03:21:44 wrote data/Data.lua 51077 items
+24.12 04:22:24 comm new snapshot, 100316 lots, 1.00 h since the last one, 189116 pieces sold, 28608 taken down
+24.12 04:22:26 items new snapshot, 163692 lots, 1.00 h since the last one, 3947 pieces sold, 190 taken down
+24.12 04:22:36 wrote data/Data.lua 50958 items
+24.12 05:23:15 comm new snapshot, 90373 lots, 1.00 h since the last one, 179887 pieces sold, 31060 taken down
+24.12 05:23:17 items new snapshot, 149962 lots, 1.00 h since the last one, 3759 pieces sold, 77 taken down
+24.12 05:23:22 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 05:23:27 wrote data/Data.lua 50842 items
+24.12 06:14:08 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+24.12 06:14:10 wrote data/Data.lua 50842 items
+24.12 06:24:27 comm new snapshot, 82001 lots, 1.00 h since the last one, 176947 pieces sold, 12864 taken down
+24.12 06:24:28 items new snapshot, 137758 lots, 1.00 h since the last one, 3954 pieces sold, 101 taken down
+24.12 06:24:38 wrote data/Data.lua 50704 items
+24.12 07:15:12 comm new snapshot, 75907 lots, 1.00 h since the last one, 161763 pieces sold, 12992 taken down
+24.12 07:15:13 items new snapshot, 130508 lots, 1.00 h since the last one, 3585 pieces sold, 309 taken down
+24.12 07:15:19 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+24.12 07:15:24 wrote data/Data.lua 50610 items
+24.12 08:16:11 comm new snapshot, 74781 lots, 1.00 h since the last one, 167144 pieces sold, 16791 taken down
+24.12 08:16:13 items new snapshot, 124928 lots, 1.00 h since the last one, 5297 pieces sold, 401 taken down
+24.12 08:16:23 wrote data/Data.lua 50562 items
+24.12 09:17:15 comm new snapshot, 80135 lots, 1.00 h since the last one, 157940 pieces sold, 22183 taken down
+24.12 09:17:17 items new snapshot, 128328 lots, 1.00 h since the last one, 4756 pieces sold, 227 taken down
+24.12 09:17:25 wrote data/Data.lua 50593 items
+24.12 10:18:04 comm new snapshot, 87577 lots, 1.00 h since the last one, 236028 pieces sold, 41815 taken down
+24.12 10:18:05 items new snapshot, 135415 lots, 1.00 h since the last one, 6395 pieces sold, 238 taken down
+24.12 10:18:13 wrote data/Data.lua 50669 items
+24.12 11:19:01 comm new snapshot, 97847 lots, 1.00 h since the last one, 213793 pieces sold, 41893 taken down
+24.12 11:19:03 items new snapshot, 144742 lots, 1.00 h since the last one, 6317 pieces sold, 716 taken down
+24.12 11:19:11 wrote data/Data.lua 50809 items
+24.12 12:19:48 comm new snapshot, 103976 lots, 1.00 h since the last one, 252835 pieces sold, 45381 taken down
+24.12 12:19:50 items new snapshot, 154048 lots, 1.00 h since the last one, 7256 pieces sold, 1025 taken down
+24.12 12:19:54 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 12:19:58 wrote data/Data.lua 50911 items
+24.12 13:20:36 comm new snapshot, 112804 lots, 1.00 h since the last one, 267150 pieces sold, 41856 taken down
+24.12 13:20:38 items new snapshot, 162316 lots, 1.00 h since the last one, 7385 pieces sold, 550 taken down
+24.12 13:20:46 wrote data/Data.lua 51027 items
+24.12 14:21:43 comm new snapshot, 117164 lots, 1.00 h since the last one, 309410 pieces sold, 111220 taken down
+24.12 14:21:45 items new snapshot, 166622 lots, 1.00 h since the last one, 8212 pieces sold, 557 taken down
+24.12 14:21:51 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 14:21:56 wrote data/Data.lua 51101 items
+24.12 15:12:39 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 15:12:40 wrote data/Data.lua 51101 items
+24.12 15:22:57 comm new snapshot, 118194 lots, 1.00 h since the last one, 271561 pieces sold, 51412 taken down
+24.12 15:22:59 items new snapshot, 172183 lots, 1.00 h since the last one, 7340 pieces sold, 489 taken down
+24.12 15:23:06 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 15:23:11 wrote data/Data.lua 51165 items
+24.12 16:23:57 comm new snapshot, 122293 lots, 1.00 h since the last one, 397375 pieces sold, 58087 taken down
+24.12 16:23:59 items new snapshot, 172587 lots, 1.00 h since the last one, 6896 pieces sold, 693 taken down
+24.12 16:24:06 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+24.12 16:24:11 wrote data/Data.lua 51221 items
+24.12 17:14:52 comm new snapshot, 121167 lots, 1.00 h since the last one, 370584 pieces sold, 89379 taken down
+24.12 17:14:54 items new snapshot, 169956 lots, 1.00 h since the last one, 7855 pieces sold, 674 taken down
+24.12 17:15:01 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 17:15:06 wrote data/Data.lua 51281 items
+24.12 18:15:53 comm new snapshot, 120659 lots, 1.00 h since the last one, 329278 pieces sold, 41800 taken down
+24.12 18:15:55 items new snapshot, 168225 lots, 1.00 h since the last one, 6950 pieces sold, 527 taken down
+24.12 18:16:01 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+24.12 18:16:07 wrote data/Data.lua 51307 items
+24.12 19:16:54 comm new snapshot, 121707 lots, 1.00 h since the last one, 248128 pieces sold, 79995 taken down
+24.12 19:16:56 items new snapshot, 166256 lots, 1.00 h since the last one, 6831 pieces sold, 482 taken down
+24.12 19:17:06 wrote data/Data.lua 51293 items
+24.12 20:18:07 comm new snapshot, 117714 lots, 1.00 h since the last one, 311889 pieces sold, 31069 taken down
+24.12 20:18:09 items new snapshot, 161768 lots, 1.00 h since the last one, 6919 pieces sold, 564 taken down
+24.12 20:19:53 names: 0 learned, 652 unknown to Blizzard, 0 failed, 0 left for later
+24.12 20:19:56 wrote data/Data.lua 51296 items
+24.12 20:44:21 names: 0 learned, 1592 unknown to Blizzard, 0 failed, 0 left for later
+24.12 20:44:22 wrote data/Data.lua 51296 items
+24.12 20:56:37 names: 0 learned, 767 unknown to Blizzard, 0 failed, 0 left for later
+24.12 20:56:38 wrote data/Data.lua 51296 items
+24.12 21:17:00 comm new snapshot, 116889 lots, 1.00 h since the last one, 279762 pieces sold, 67207 taken down
+24.12 21:17:01 items new snapshot, 158666 lots, 1.00 h since the last one, 7534 pieces sold, 582 taken down
+24.12 21:17:11 names: 2 learned, 29 unknown to Blizzard, 0 failed, 0 left for later
+24.12 21:17:14 wrote data/Data.lua 51303 items
+24.12 21:57:51 names: 0 learned, 9 unknown to Blizzard, 0 failed, 0 left for later
+24.12 21:57:52 wrote data/Data.lua 51303 items
+24.12 22:18:16 comm new snapshot, 117879 lots, 1.00 h since the last one, 301746 pieces sold, 50000 taken down
+24.12 22:18:17 items new snapshot, 156480 lots, 1.00 h since the last one, 8611 pieces sold, 368 taken down
+24.12 22:18:24 names: 0 learned, 9 unknown to Blizzard, 0 failed, 0 left for later
+24.12 22:18:28 wrote data/Data.lua 51337 items
+24.12 22:49:01 names: 0 learned, 18 unknown to Blizzard, 0 failed, 0 left for later
+24.12 22:49:02 wrote data/Data.lua 51337 items
+24.12 23:19:29 comm new snapshot, 116614 lots, 1.00 h since the last one, 353370 pieces sold, 37862 taken down
+24.12 23:19:31 items new snapshot, 154194 lots, 1.00 h since the last one, 9525 pieces sold, 560 taken down
+24.12 23:19:37 names: 0 learned, 11 unknown to Blizzard, 0 failed, 0 left for later
+24.12 23:19:41 wrote data/Data.lua 51360 items
+24.12 23:50:13 names: 0 learned, 6 unknown to Blizzard, 0 failed, 0 left for later
+24.12 23:50:14 wrote data/Data.lua 51360 items
+25.12 00:10:42 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 00:10:43 wrote data/Data.lua 50659 items
+25.12 00:21:00 comm new snapshot, 113473 lots, 1.00 h since the last one, 278302 pieces sold, 65277 taken down
+25.12 00:21:02 items new snapshot, 153705 lots, 1.00 h since the last one, 7908 pieces sold, 424 taken down
+25.12 00:21:07 names: 0 learned, 5 unknown to Blizzard, 0 failed, 0 left for later
+25.12 00:21:11 wrote data/Data.lua 50718 items
+25.12 00:51:40 names: 0 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+25.12 00:51:42 wrote data/Data.lua 50718 items
+25.12 01:12:04 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 01:12:05 wrote data/Data.lua 50718 items
+25.12 01:22:20 comm new snapshot, 111895 lots, 1.00 h since the last one, 229516 pieces sold, 74623 taken down
+25.12 01:22:21 items new snapshot, 150691 lots, 1.00 h since the last one, 6561 pieces sold, 400 taken down
+25.12 01:22:27 names: 0 learned, 7 unknown to Blizzard, 0 failed, 0 left for later
+25.12 01:22:31 wrote data/Data.lua 50733 items
+25.12 01:53:19 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 01:53:20 wrote data/Data.lua 50733 items
+25.12 02:23:52 comm new snapshot, 106570 lots, 1.00 h since the last one, 220085 pieces sold, 58599 taken down
+25.12 02:23:54 items new snapshot, 144681 lots, 1.00 h since the last one, 5156 pieces sold, 284 taken down
+25.12 02:24:00 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 02:24:05 wrote data/Data.lua 50712 items
+25.12 03:14:42 comm new snapshot, 99942 lots, 1.00 h since the last one, 171297 pieces sold, 39437 taken down
+25.12 03:14:44 items new snapshot, 137860 lots, 1.00 h since the last one, 3773 pieces sold, 138 taken down
+25.12 03:14:54 wrote data/Data.lua 50647 items
+25.12 03:55:33 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 03:55:35 wrote data/Data.lua 50647 items
+25.12 04:15:59 comm new snapshot, 90643 lots, 1.00 h since the last one, 181957 pieces sold, 15182 taken down
+25.12 04:16:01 items new snapshot, 129858 lots, 1.00 h since the last one, 3191 pieces sold, 75 taken down
+25.12 04:16:07 names: 3 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 04:16:12 wrote data/Data.lua 50556 items
+25.12 05:16:54 comm new snapshot, 83316 lots, 1.00 h since the last one, 171909 pieces sold, 19604 taken down
+25.12 05:16:56 items new snapshot, 121748 lots, 1.00 h since the last one, 2800 pieces sold, 96 taken down
+25.12 05:17:02 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 05:17:06 wrote data/Data.lua 50490 items
+25.12 06:18:00 comm new snapshot, 76627 lots, 1.00 h since the last one, 138402 pieces sold, 12647 taken down
+25.12 06:18:01 items new snapshot, 114565 lots, 1.00 h since the last one, 2869 pieces sold, 77 taken down
+25.12 06:18:07 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 06:18:11 wrote data/Data.lua 50414 items
+25.12 07:19:05 comm new snapshot, 73510 lots, 1.00 h since the last one, 131672 pieces sold, 6484 taken down
+25.12 07:19:06 items new snapshot, 108685 lots, 1.00 h since the last one, 3660 pieces sold, 99 taken down
+25.12 07:19:12 wrote data/Data.lua 50368 items
+25.12 08:19:51 comm new snapshot, 73818 lots, 1.00 h since the last one, 123352 pieces sold, 16766 taken down
+25.12 08:19:52 items new snapshot, 106412 lots, 1.00 h since the last one, 4350 pieces sold, 224 taken down
+25.12 08:19:56 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 08:19:59 wrote data/Data.lua 50335 items
+25.12 09:20:46 comm new snapshot, 78416 lots, 1.00 h since the last one, 149807 pieces sold, 27067 taken down
+25.12 09:20:47 items new snapshot, 108350 lots, 1.00 h since the last one, 5479 pieces sold, 240 taken down
+25.12 09:20:51 names: 0 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+25.12 09:20:54 wrote data/Data.lua 50385 items
+25.12 09:51:24 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 09:51:25 wrote data/Data.lua 50385 items
+25.12 10:11:43 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 10:11:44 wrote data/Data.lua 50385 items
+25.12 10:21:57 comm new snapshot, 86984 lots, 1.00 h since the last one, 186643 pieces sold, 31393 taken down
+25.12 10:21:58 items new snapshot, 116950 lots, 1.00 h since the last one, 5689 pieces sold, 298 taken down
+25.12 10:22:02 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 10:22:05 wrote data/Data.lua 50481 items
+25.12 10:52:30 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 10:52:32 wrote data/Data.lua 50481 items
+25.12 11:22:55 comm new snapshot, 95524 lots, 1.00 h since the last one, 216683 pieces sold, 57950 taken down
+25.12 11:22:57 items new snapshot, 127267 lots, 1.00 h since the last one, 6058 pieces sold, 370 taken down
+25.12 11:23:01 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 11:23:04 wrote data/Data.lua 50581 items
+25.12 12:03:34 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 12:03:35 wrote data/Data.lua 50581 items
+25.12 12:23:54 comm new snapshot, 100954 lots, 1.00 h since the last one, 313383 pieces sold, 48594 taken down
+25.12 12:23:55 items new snapshot, 137851 lots, 1.00 h since the last one, 7094 pieces sold, 547 taken down
+25.12 12:24:03 wrote data/Data.lua 50741 items
+25.12 13:14:57 comm new snapshot, 107365 lots, 1.00 h since the last one, 246050 pieces sold, 48854 taken down
+25.12 13:15:00 items new snapshot, 146209 lots, 1.00 h since the last one, 7475 pieces sold, 563 taken down
+25.12 13:15:06 names: 1 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 13:15:11 wrote data/Data.lua 50846 items
+25.12 13:45:43 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 13:45:45 wrote data/Data.lua 50846 items
+25.12 14:16:12 comm new snapshot, 112965 lots, 1.00 h since the last one, 268632 pieces sold, 67113 taken down
+25.12 14:16:14 items new snapshot, 152584 lots, 1.00 h since the last one, 6913 pieces sold, 598 taken down
+25.12 14:16:21 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 14:16:26 wrote data/Data.lua 50918 items
+25.12 14:46:55 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 14:46:57 wrote data/Data.lua 50918 items
+25.12 15:17:27 comm new snapshot, 118152 lots, 1.00 h since the last one, 346469 pieces sold, 96841 taken down
+25.12 15:17:29 items new snapshot, 159794 lots, 1.00 h since the last one, 6350 pieces sold, 731 taken down
+25.12 15:17:35 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 15:17:41 wrote data/Data.lua 51011 items
+25.12 15:48:10 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 15:48:12 wrote data/Data.lua 51011 items
+25.12 16:08:33 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 16:08:35 wrote data/Data.lua 51011 items
+25.12 16:18:50 comm new snapshot, 119117 lots, 1.00 h since the last one, 272639 pieces sold, 70276 taken down
+25.12 16:18:52 items new snapshot, 167064 lots, 1.00 h since the last one, 7405 pieces sold, 689 taken down
+25.12 16:18:59 names: 1 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 16:19:04 wrote data/Data.lua 51124 items
+25.12 16:49:37 names: 0 learned, 4 unknown to Blizzard, 0 failed, 0 left for later
+25.12 16:49:39 wrote data/Data.lua 51124 items
+25.12 17:10:00 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 17:10:01 wrote data/Data.lua 51124 items
+25.12 17:20:17 comm new snapshot, 118410 lots, 1.00 h since the last one, 424074 pieces sold, 36536 taken down
+25.12 17:20:19 items new snapshot, 172214 lots, 1.00 h since the last one, 6903 pieces sold, 750 taken down
+25.12 17:20:30 wrote data/Data.lua 51174 items
+25.12 17:51:01 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 17:51:03 wrote data/Data.lua 51174 items
+25.12 18:11:24 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 18:11:25 wrote data/Data.lua 51174 items
+25.12 18:21:54 comm new snapshot, 121677 lots, 1.00 h since the last one, 457788 pieces sold, 46574 taken down
+25.12 18:21:55 items new snapshot, 178597 lots, 1.00 h since the last one, 6865 pieces sold, 670 taken down
+25.12 18:21:59 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 18:22:02 wrote data/Data.lua 51205 items
+25.12 19:02:30 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 19:02:31 wrote data/Data.lua 51205 items
+25.12 19:12:45 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 19:12:46 wrote data/Data.lua 51205 items
+25.12 19:22:58 comm new snapshot, 125552 lots, 1.00 h since the last one, 465681 pieces sold, 55000 taken down
+25.12 19:23:00 items new snapshot, 183080 lots, 1.00 h since the last one, 7624 pieces sold, 722 taken down
+25.12 19:23:04 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+25.12 19:23:07 wrote data/Data.lua 51278 items
+25.12 20:13:42 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+25.12 20:13:43 wrote data/Data.lua 51278 items
+25.12 20:23:56 comm new snapshot, 129082 lots, 1.00 h since the last one, 373354 pieces sold, 58846 taken down
+25.12 20:23:58 items new snapshot, 188332 lots, 1.00 h since the last one, 8308 pieces sold, 714 taken down
+25.12 20:24:02 names: 1 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+25.12 20:24:05 wrote data/Data.lua 51358 items
+25.12 20:44:25 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 20:44:26 wrote data/Data.lua 51358 items
+25.12 21:24:53 comm new snapshot, 132660 lots, 1.00 h since the last one, 313892 pieces sold, 63190 taken down
+25.12 21:24:54 items new snapshot, 194674 lots, 1.00 h since the last one, 8498 pieces sold, 1095 taken down
+25.12 21:25:01 wrote data/Data.lua 51450 items
+25.12 22:15:37 comm new snapshot, 138736 lots, 1.00 h since the last one, 352036 pieces sold, 73458 taken down
+25.12 22:15:38 items new snapshot, 202891 lots, 1.00 h since the last one, 9300 pieces sold, 943 taken down
+25.12 22:15:42 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+25.12 22:15:45 wrote data/Data.lua 51544 items
+25.12 23:16:25 comm new snapshot, 142515 lots, 1.00 h since the last one, 371044 pieces sold, 124910 taken down
+25.12 23:16:26 items new snapshot, 208856 lots, 1.00 h since the last one, 8384 pieces sold, 769 taken down
+25.12 23:16:33 wrote data/Data.lua 51613 items
+26.12 00:07:19 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+26.12 00:07:20 wrote data/Data.lua 50708 items
+26.12 00:17:37 comm new snapshot, 141573 lots, 1.00 h since the last one, 375307 pieces sold, 51721 taken down
+26.12 00:17:39 items new snapshot, 210738 lots, 1.00 h since the last one, 7827 pieces sold, 740 taken down
+26.12 00:17:44 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 00:17:49 wrote data/Data.lua 50747 items
+26.12 01:08:34 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 01:08:35 wrote data/Data.lua 50747 items
+26.12 01:18:52 comm new snapshot, 139416 lots, 1.00 h since the last one, 265678 pieces sold, 44435 taken down
+26.12 01:18:54 items new snapshot, 203369 lots, 1.00 h since the last one, 8974 pieces sold, 518 taken down
+26.12 01:18:59 names: 0 learned, 2 unknown to Blizzard, 0 failed, 0 left for later
+26.12 01:19:03 wrote data/Data.lua 50721 items
+26.12 02:19:42 comm new snapshot, 130375 lots, 1.00 h since the last one, 301126 pieces sold, 44233 taken down
+26.12 02:19:44 items new snapshot, 193235 lots, 1.00 h since the last one, 6857 pieces sold, 502 taken down
+26.12 02:19:49 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 02:19:54 wrote data/Data.lua 50685 items
+26.12 03:20:43 comm new snapshot, 117716 lots, 1.00 h since the last one, 210199 pieces sold, 26588 taken down
+26.12 03:20:45 items new snapshot, 181025 lots, 1.00 h since the last one, 5098 pieces sold, 312 taken down
+26.12 03:20:54 wrote data/Data.lua 50636 items
+26.12 04:21:36 comm new snapshot, 105668 lots, 1.00 h since the last one, 256413 pieces sold, 24607 taken down
+26.12 04:21:37 items new snapshot, 167378 lots, 1.00 h since the last one, 4442 pieces sold, 179 taken down
+26.12 04:21:46 wrote data/Data.lua 50535 items
+26.12 04:52:13 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 04:52:14 wrote data/Data.lua 50535 items
+26.12 05:12:41 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 05:12:42 wrote data/Data.lua 50535 items
+26.12 05:23:01 comm new snapshot, 97766 lots, 1.00 h since the last one, 142790 pieces sold, 11213 taken down
+26.12 05:23:02 items new snapshot, 154153 lots, 1.00 h since the last one, 3681 pieces sold, 138 taken down
+26.12 05:23:11 wrote data/Data.lua 50419 items
+26.12 06:24:02 comm new snapshot, 87080 lots, 1.00 h since the last one, 147687 pieces sold, 14277 taken down
+26.12 06:24:04 items new snapshot, 141382 lots, 1.00 h since the last one, 3252 pieces sold, 126 taken down
+26.12 06:24:15 wrote data/Data.lua 50291 items
+26.12 07:15:01 comm new snapshot, 81893 lots, 1.00 h since the last one, 178137 pieces sold, 8830 taken down
+26.12 07:15:02 items new snapshot, 132222 lots, 1.00 h since the last one, 3966 pieces sold, 164 taken down
+26.12 07:15:08 names: 1 learned, 0 unknown to Blizzard, 0 failed, 0 left for later
+26.12 07:15:14 wrote data/Data.lua 50206 items
+26.12 08:15:56 comm new snapshot, 80104 lots, 1.00 h since the last one, 143549 pieces sold, 9239 taken down
+26.12 08:15:57 items new snapshot, 127420 lots, 1.00 h since the last one, 5152 pieces sold, 206 taken down
+26.12 08:16:03 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 08:16:09 wrote data/Data.lua 50146 items
+26.12 09:16:51 comm new snapshot, 82271 lots, 1.00 h since the last one, 192802 pieces sold, 13491 taken down
+26.12 09:16:53 items new snapshot, 130622 lots, 1.00 h since the last one, 5478 pieces sold, 259 taken down
+26.12 09:17:03 wrote data/Data.lua 50196 items
+26.12 10:17:58 comm new snapshot, 92340 lots, 1.00 h since the last one, 191084 pieces sold, 40535 taken down
+26.12 10:17:59 items new snapshot, 140058 lots, 1.00 h since the last one, 5979 pieces sold, 245 taken down
+26.12 10:18:06 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+26.12 10:18:11 wrote data/Data.lua 50345 items
+26.12 11:19:11 comm new snapshot, 100619 lots, 1.00 h since the last one, 247703 pieces sold, 42694 taken down
+26.12 11:19:13 items new snapshot, 152614 lots, 1.00 h since the last one, 6907 pieces sold, 773 taken down
+26.12 11:19:20 names: 0 learned, 3 unknown to Blizzard, 0 failed, 0 left for later
+26.12 11:19:26 wrote data/Data.lua 50471 items
+26.12 12:20:20 comm new snapshot, 105806 lots, 1.00 h since the last one, 265430 pieces sold, 49163 taken down
+26.12 12:20:23 items new snapshot, 165491 lots, 1.00 h since the last one, 6989 pieces sold, 682 taken down
+26.12 12:20:29 names: 0 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 12:20:35 wrote data/Data.lua 50597 items
+26.12 13:21:28 comm new snapshot, 110819 lots, 1.00 h since the last one, 259239 pieces sold, 65082 taken down
+26.12 13:21:30 items new snapshot, 173423 lots, 1.00 h since the last one, 8211 pieces sold, 1019 taken down
+26.12 13:21:37 names: 1 learned, 1 unknown to Blizzard, 0 failed, 0 left for later
+26.12 13:21:42 wrote data/Data.lua 50774 items
